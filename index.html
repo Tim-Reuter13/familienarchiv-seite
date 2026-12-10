@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Familienarchiv</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at top,#2c251d,#161411 66%);color:#f6ead7;font:17px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif}
+form{width:min(360px,90vw);text-align:center;padding:24px 0}
+.wappen{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:18px;background:#caa677;color:#1c1813;font:700 1.3rem Georgia,serif;margin-bottom:14px}
+h1{font:600 2rem/1.15 Georgia,serif;margin:0 0 6px}
+.hilfe{color:#cdbca6;margin:0 0 22px;font-size:.95rem}
+.feld{position:relative}
+input[type=password],input[type=text]{width:100%;padding:14px 52px 14px 16px;border-radius:12px;border:1px solid #66583f;background:#201c18;color:#f6ead7;font:inherit;font-size:18px;text-align:center}
+input:focus-visible,button:focus-visible{outline:2px solid #f6d4a9;outline-offset:2px}
+.auge{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:42px;height:42px;border:0;border-radius:10px;background:none;color:#cdbca6;cursor:pointer;display:grid;place-items:center}
+.auge svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.merken{display:flex;align-items:center;justify-content:center;gap:9px;margin:14px 0 4px;color:#dccdbb;font-size:.93rem;cursor:pointer}
+.merken input{width:19px;height:19px;accent-color:#caa677}
+#go{width:100%;margin-top:14px;padding:14px;border:0;border-radius:12px;background:#caa677;color:#1c1813;font:inherit;font-weight:700;cursor:pointer}
+#go:disabled{opacity:.6;cursor:wait}
+#msg{min-height:3em;margin:14px 0 0;color:#f0cca5}
+#gross{min-height:1.4em;margin:6px 0 0;color:#f0a398;font-size:.88rem}
+</style>
+</head>
+<body>
+<form id="f" autocomplete="on">
+  <div class="wappen" aria-hidden="true">FA</div>
+  <h1>Familienarchiv</h1>
+  <p class="hilfe">Bitte das Passwort eingeben. Groß- und Kleinschreibung zählt.</p>
+  <div class="feld">
+    <input id="pw" type="password" aria-label="Passwort" placeholder="Passwort" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required autofocus>
+    <button type="button" class="auge" id="zeigen" aria-label="Passwort anzeigen" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+  </div>
+  <p id="gross" role="status"></p>
+  <label class="merken"><input type="checkbox" id="merken" checked> Auf diesem Gerät angemeldet bleiben</label>
+  <button id="go">Öffnen</button>
+  <p id="msg" role="status" aria-live="polite"></p>
+</form>
+<script src="tor.js?v=5"></script>
+</body>
+</html>
