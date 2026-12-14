@@ -10,11 +10,11 @@ function start(data){
   const words=norm(q.value).trim().split(/\s+/).filter(Boolean);
   const a=Number(from.value)||0,b=Number(until.value)||Infinity;
   if(a>b){status.textContent="Das Startjahr liegt nach dem Endjahr.";box.replaceChildren();return;}
-  const rows=data.filter(r=>(!kind.value||r.kind===kind.value)&&r.year>=a&&r.year<=b&&words.every(w=>norm([r.year,r.kind,r.title,r.detail,r.source,...r.names].join(" ")).includes(w)));
+  const rows=data.filter(r=>(!kind.value||r.kind===kind.value)&&(r.year==null?(!from.value&&!until.value):r.year>=a&&r.year<=b)&&words.every(w=>norm([r.year,r.kind,r.title,r.detail,r.source,...r.names].join(" ")).includes(w)));
   status.textContent=rows.length+" von "+data.length+" Registereinträgen";
   box.replaceChildren(...rows.map(r=>{
    const node=tag("article");node.className="event";
-   const date=tag("span",r.year);date.className="year";
+   const date=tag("span",r.year??"o. J.");date.className="year";
    const wrap=tag("div");const badge=tag("span",r.kind);badge.className="badge";
    wrap.append(badge,tag("h2",r.title),tag("p",r.detail));
    if(/^https:\/\//.test(r.url)){const link=tag("a",r.source);link.href=r.url;link.target="_blank";link.rel="noopener noreferrer";wrap.append(link)}
@@ -24,4 +24,4 @@ function start(data){
  }
  for(const e of [kind,q,from,until])e.addEventListener("input",draw);draw();
 }
-fetch("daten.json?v=2").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(start).catch(()=>{$("status").textContent="Das Register konnte nicht geladen werden."});
+fetch("daten.json?v=3").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(start).catch(()=>{$("status").textContent="Das Register konnte nicht geladen werden."});
