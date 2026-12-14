@@ -30,7 +30,7 @@ function start(data){
  const placeName=id=>placesBy.get(id)?.name??id;
  const sourceName=id=>sourcesBy.get(id)?.title??"";
  const placeFilter=byId("place"), typeFilter=byId("type"), search=byId("search"), reset=byId("reset");
- const labels={familienregister:"Familienregister",haushaltsregister:"Haushaltsregister",taufbuch:"Taufbuch",adressbuch:"Adressbuch",steuer:"Steuerliste",aktenfund:"Archivakte",ortspresse:"Ortsmeldung",sterberegister:"Sterberegister",todesanzeige:"Todesanzeige",trauregister:"Trauung",gedenkbuch:"Nachruf / Gedenkbuch"};
+ const labels={ortsleben:"Ortsleben seit 2000",familienregister:"Familienregister",haushaltsregister:"Haushaltsregister",taufbuch:"Taufbuch",adressbuch:"Adressbuch",steuer:"Steuerliste",aktenfund:"Archivakte",ortspresse:"Ortsmeldung",sterberegister:"Sterberegister",todesanzeige:"Todesanzeige",trauregister:"Trauung",gedenkbuch:"Nachruf / Gedenkbuch"};
  const kind=h=>h.kind??(h.year===1815?"haushaltsregister":"taufbuch");
  const matchingType=k=>!typeFilter.value||typeFilter.value===k;
  for(const p of places){const o=el("option",null,p.name);o.value=p.id;placeFilter.append(o)}
@@ -80,6 +80,19 @@ function start(data){
    }
   }
   coverage.append(el("p",null,"Teilweise übertragen. Scans mit Einträgen sind nicht automatisch vollständig, und weitere Registerseiten können vor oder nach diesen Blöcken liegen."));
+ }
+ const modernPanel=byId("modern-news");
+ if(modernPanel){
+  const cards=(data.modern??[]).slice().sort((a,b)=>b.year-a.year).map(story=>{
+   const node=eventCard(story);
+   const ul=el("ul","members");
+   for(const m of story.members){const li=el("li",null,m.name);li.append(el("small",null,m.role));ul.append(li);}
+   if(ul.children.length)node.lastElementChild.append(ul);
+   const a=el("a",null,"Im Archiv suchen");a.href="#netz";
+   a.addEventListener("click",()=>{search.value=story.title;typeFilter.value="ortsleben";placeFilter.value="";render();});
+   node.lastElementChild.append(a);return node;
+  });
+  clear("modern-news",cards,"Für diesen Ort sind noch keine jüngeren Meldungen verfügbar.");
  }
  const countNames=surnameGroups.reduce((sum,g)=>sum+g.names.length,0);
  const totalPersonEntries=households.reduce((sum,h)=>sum+h.members.length,0);
@@ -146,7 +159,7 @@ function start(data){
     const bar=el("b");bar.setAttribute("aria-hidden","true");row.append(el("span",null,parent.name),bar,el("span",null,child.name));edges.append(row);
    }
    b.append(edges);
-  }else b.append(el("p",null,["adressbuch","sterberegister","ortspresse","aktenfund"].includes(kind(h))?"Einzelnennungen dieser Quelle, keine Haushalts- oder Verwandtschaftsgruppe.":"Gemeinsam erfasst; keine Eltern-Kind-Kante aus dieser Aufnahme abgeleitet."));
+  }else b.append(el("p",null,["adressbuch","sterberegister","ortspresse","aktenfund","ortsleben"].includes(kind(h))?"Einzelnennungen dieser Quelle, keine Haushalts- oder Verwandtschaftsgruppe.":"Gemeinsam erfasst; keine Eltern-Kind-Kante aus dieser Aufnahme abgeleitet."));
   const list=el("ul","members");for(const m of h.members){const li=el("li",null,m.name),info=[m.role,m.birth&&`Geburt: ${m.birth}`].filter(Boolean).join(" · ");if(info)li.append(el("small",null,info));list.append(li)}b.append(list);
   if(h.relatedGroupIds?.length){
    const links=el("p");links.append(el("strong",null,"Verknüpfte Quellen und Familienblätter: "));
@@ -212,7 +225,19 @@ function start(data){
 }
 
 async function openArchive() {
- const r=await fetch("./data.json.gz"); if(!r.ok||!r.body) throw Error(r.status);
- return new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json();
+ const slug=document.querySelector("[data-ortsarchiv]")?.dataset.ortsarchiv;
+ const request=slug ? fetch("../ortsarchive/neuzeit-data.json?v=1").then(r=>{if(!r.ok)throw Error(r.status);return r.json();}) : Promise.resolve({});
+ const original=slug==="sulmingen" ? Promise.resolve({places:[{id:"sulmingen",name:"Sulmingen"}],sources:[],events:[],surnameGroups:[],households:[]}) : fetch("./data.json.gz").then(r=>{
+  if(!r.ok||!r.body)throw Error(r.status);
+  return new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).json();
+ });
+ const [base,all]=await Promise.all([original,request.catch(e=>{if(slug==="sulmingen")throw e;return {};} )]);
+ if(slug==="schemmerhofen"&&!base.places.some(p=>p.id===slug))base.places.push({id:slug,name:"Schemmerhofen (Gemeinde)"});
+ const modern=(all[slug]??[]).map(s=>({...s,place:base.places.find(p=>p.id===slug)?.id??base.places[0]?.id,source:s.id}));
+ base.modern=modern;
+ base.sources.unshift(...modern.map(s=>({id:s.id,title:s.sourceTitle,url:s.url})));
+ base.events.unshift(...modern);
+ base.households.unshift(...modern.map(s=>({...s,kind:"ortsleben"})));
+ return base;
 }
 openArchive().then(start).catch(()=>{byId("status").textContent="Die Archivdaten konnten nicht geladen werden. Bitte lade die Seite neu."});
