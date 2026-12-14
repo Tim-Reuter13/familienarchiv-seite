@@ -2482,11 +2482,17 @@
     "year": 1914,
     "kind": "Namensnennung",
     "title": "Franz Maier",
-    "detail": "Ort im Index: Sulmingen, O.-A. Laupheim. Veröffentlicht am 1914-10-07; das ist nicht zwingend das Ereignisdatum. Keine automatische Zusammenführung mit gleichnamigen Einträgen.",
+    "detail": "Ort im Index: Sulmingen, O.-A. Laupheim. Veröffentlicht am 1914-10-07; das ist nicht zwingend das Ereignisdatum. Keine automatische Zusammenführung mit gleichnamigen Einträgen. CompGen erschließt hier Ausgabe 83, S. 966, Württembergische Liste 31, mit dem Vermerk zum Infanterie-Regiment 124. Das Geburtsdatum ist im Index nicht angegeben.",
     "source": "Deutsche Verlustlisten, CompGen-Index mit Vorlage · Ausgabe 83, S. 966",
     "url": "https://des.genealogy.net/search/show/143865",
     "names": [
       "Franz Maier"
+    ],
+    "related": [
+      {
+        "label": "Originalseite 966",
+        "url": "https://files.genealogy.net/verlustlisten/00966.jpeg"
+      }
     ]
   },
   {
@@ -3282,26 +3288,38 @@
     "year": 1941,
     "kind": "Zeitung · OCR",
     "title": "Lorenz Mayer junior: Zeitungsanzeige nennt seine Eltern",
-    "detail": "Die Texterkennung nennt Lorenz Mayer (21) sowie die Eltern Lorenz Mayer, Gemeindepfleger, und Kreszentia geb. Fischer. Auch Ebisweiler und Aulendorf stehen im Anzeigentext; daraus lässt sich kein genauer Wohnort einzelner Geschwister ableiten. Die Eltern passen zur Sulminger Silberhochzeitsmeldung 1934. Originalscan noch nicht gegengelesen.",
+    "detail": "Laut Seiten-OCR starb Lorenz Mayer junior am 22. Juli 1941, 21 Jahre alt. Die Anzeige nennt Lorenz Mayer, Gemeindepfleger, und Kreszentia geb. Fischer als Eltern. Sie ist auf den 7. August datiert und kündigt für den 9. August einen Trauergottesdienst in Sulmingen an. Ebisweiler und Aulendorf sind Mitzeichnungsorte, keine zugewiesenen Wohnorte einzelner Geschwister. Originalscan noch nicht gegengelesen.",
     "source": "Verbo, 8. August 1941, S. 4",
     "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZF7NV2O5WERS2FW6DFSNGYQSRNTAFNP4?issuepage=4",
     "names": [
       "Lorenz Mayer junior",
       "Lorenz Mayer",
       "Kreszentia Fischer"
+    ],
+    "related": [
+      {
+        "label": "Anzeige für Anton Mayer mit Rückverweis auf den Bruder, 1943",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/N37S4YPAZL24JZINOITBWAPUN7HMVAAF?issuepage=6"
+      }
     ]
   },
   {
     "year": 1943,
     "kind": "Zeitung · OCR",
     "title": "Anton Mayer: Zweite Anzeige führt zur Familie Mayer–Fischer",
-    "detail": "Die Texterkennung nennt Anton Mayer (28), die Eltern Lorenz Mayer und Kreszentia geb. Fischer sowie einen 1941 verstorbenen Bruder. Das passt zur Anzeige für Lorenz junior, ist aber noch am Originalscan abzugleichen. Die Eltern der Mutter bleiben unbekannt.",
+    "detail": "Laut Seiten-OCR starb Anton Mayer am 27. August 1943 mit 28 Jahren. Die Anzeige nennt dieselben Eltern Lorenz Mayer und Kreszentia geb. Fischer und einen im Juli 1941 gestorbenen Bruder. Das stützt die Zuordnung zu Lorenz junior, dessen Anzeige den 22. Juli 1941 nennt. Die Nachricht ist am 8. Oktober datiert, die Zeitung erschien am 9. Oktober. Genannt werden auch Ebisweiler, Aulendorf, Biberach und Geislingen, ohne Zuordnung zu bestimmten Angehörigen. Originalscan noch nicht gegengelesen.",
     "source": "Donau-Bodensee-Zeitung, 9. Oktober 1943, S. 6",
     "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/N37S4YPAZL24JZINOITBWAPUN7HMVAAF?issuepage=6",
     "names": [
       "Anton Mayer",
       "Lorenz Mayer",
       "Kreszentia Fischer"
+    ],
+    "related": [
+      {
+        "label": "Anzeige für Lorenz Mayer junior, 1941",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZF7NV2O5WERS2FW6DFSNGYQSRNTAFNP4?issuepage=4"
+      }
     ]
   },
   {
@@ -3376,6 +3394,26 @@
     "source": "Sulminger Dorffest, Vereinsvorstellungen",
     "url": "https://www.sulminger-dorffest.de/vereine/",
     "names": []
+  },
+  {
+    "year": 1969,
+    "title": "Benedikt Maier aus Sulmingen auf der CDU-Landesliste",
+    "detail": "Die amtliche Wahlstatistik vom 28. September führt den technischen Angestellten bei der CDU auf Listenplatz 20, nicht als Direktkandidaten im Wahlkreis Biberach. Ein Bundestagsmandat ist damit nicht belegt.",
+    "source": "Amtliche Wahlstatistik zur Bundestagswahl 1969, S. 300",
+    "url": "https://fritz.freiburg.de/Bibliothek/6900wb__.pdf#page=2",
+    "names": [
+      "Benedikt Maier"
+    ],
+    "kind": "Öffentliche Ämter · Zeitdokument"
+  },
+  {
+    "year": 1969,
+    "title": "Maier aus Sulmingen in der 5. Bundesversammlung",
+    "detail": "Das amtliche Mitgliederverzeichnis unterscheidet den Eintrag Maier (Sulmingen) von einem Maier aus Parsberg. Benedikt Maier aus der Landesliste desselben Jahres ist ein naheliegender Kandidat; die Fundstelle nennt keinen Vornamen. Eine Verwandtschaft mit Lorenz Maier/Mayer ist nicht belegt.",
+    "source": "Deutscher Bundestag · 5. Bundesversammlung, Mitgliederverzeichnis",
+    "url": "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/5bundesversammlung-486424",
+    "names": [],
+    "kind": "Öffentliche Ämter · Zeitdokument"
   },
   {
     "year": 1971,
@@ -3570,6 +3608,17 @@
     "names": [
       "Alwin Hagel"
     ]
+  },
+  {
+    "year": 1987,
+    "title": "Elmar Braun aus Sulmingen im Kreisausschuss",
+    "detail": "Die öffentliche Niederschrift vom 21. September nennt Elmar Braun als Mitglied im Ausschuss für Umwelt und Technik des Landkreises, mit Beruf Biologielaborant und Ortsangabe Maselheim-Sulmingen.",
+    "source": "Kreisarchiv Biberach · Ausschuss für Umwelt und Technik, 21.09.1987, Blatt 1",
+    "url": "https://kreisarchiv.biberach.de/viewer/api/v1/records/A92x71620726585388120231011075622688/files/images/PrKTTeA_1986-1988_0198.tif/full.pdf?divID=LOG_0000#page=1",
+    "names": [
+      "Elmar Braun"
+    ],
+    "kind": "Öffentliche Ämter · Zeitdokument"
   },
   {
     "year": 1989,
