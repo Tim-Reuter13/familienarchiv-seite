@@ -2204,6 +2204,15 @@
     ]
   },
   {
+    "year": 1883,
+    "kind": "Vereinsgeschichte",
+    "title": "Der Sulminger Kriegerverein entsteht",
+    "detail": "Der heutige Verein datiert seine Gründung auf 1883. Dasselbe Jahr ergibt sich aus dem in der Fanfarenchronik belegten 100-jährigen Jubiläum 1983.",
+    "source": "Sulminger Dorffest, Vereinsvorstellungen",
+    "url": "https://www.sulminger-dorffest.de/vereine/",
+    "names": []
+  },
+  {
     "year": 1884,
     "kind": "Trauung · Archivscan",
     "title": "Joseph Benedikt Rodi × Johanna Müschle (Lesung)",
@@ -2244,6 +2253,15 @@
       "Joseph Rodi",
       "Maria Anna Hagel"
     ]
+  },
+  {
+    "year": 1884,
+    "kind": "Vereinsgeschichte",
+    "title": "Die erste Vereinsfahne der Kriegerkameradschaft",
+    "detail": "Ein Jahr nach seiner Gründung schaffte sich der Verein seine Fahne an. Laut Vereinsvorstellung ist sie erhalten.",
+    "source": "Sulminger Dorffest, Vereinsvorstellungen",
+    "url": "https://www.sulminger-dorffest.de/vereine/",
+    "names": []
   },
   {
     "year": 1885,
@@ -3226,6 +3244,20 @@
     ]
   },
   {
+    "year": 1948,
+    "kind": "Vereinsgeschichte",
+    "title": "Fünfzehn Männer gründen die Dürnachspatzen",
+    "detail": "Hans Rodi versammelte fünfzehn Männer zur Gründung des Gesangvereins. Die Festrede nennt August Maier, Rolf Barth und Heribert Hagel. Die erste Dirigentin wird nur als Frau Barth bezeichnet.",
+    "source": "OCV aktuell 2/2018, S. 16 / PDF-Seite 17",
+    "url": "https://ocv1885.com/Dateien/OCV%20aktuell/2018_2.pdf#page=17",
+    "names": [
+      "Hans Rodi",
+      "August Maier",
+      "Rolf Barth",
+      "Heribert Hagel"
+    ]
+  },
+  {
     "year": 1968,
     "kind": "Luftbild · Archivnachweis",
     "title": "Sulmingen auf zwei Bildern der Landesbefliegung",
@@ -3239,6 +3271,15 @@
         "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_luftbilder/labw-2-5935426/Luftbild%2BFilm%2B51%2BBildnr%2B313%2BBild%2B1"
       }
     ]
+  },
+  {
+    "year": 1969,
+    "kind": "Vereinsgeschichte",
+    "title": "Der Obst- und Gartenbauverein beginnt seine Arbeit",
+    "detail": "Der Verein datiert seine Arbeit in Sulmingen auf 1969. Zu den später beschriebenen Aufgaben gehören der Blumenschmuck am Kirchenberg und der Verleih von Gartengeräten.",
+    "source": "Sulminger Dorffest, Vereinsvorstellungen",
+    "url": "https://www.sulminger-dorffest.de/vereine/",
+    "names": []
   },
   {
     "year": 1971,
@@ -3309,6 +3350,15 @@
     ]
   },
   {
+    "year": 1974,
+    "kind": "Vereinsgeschichte",
+    "title": "Der Schuppen wird Teil des Sulminger Dorflebens",
+    "detail": "Die Gruppe datiert ihre Aktivitäten auf 1974. Heute nennt sie Maibaum, Weihnachtsmarkt und das Lagerleben des Baltringer Haufens beim Dorffest als Beispiele ihrer Arbeit.",
+    "source": "Sulminger Dorffest, Vereinsvorstellungen",
+    "url": "https://www.sulminger-dorffest.de/vereine/",
+    "names": []
+  },
+  {
     "year": 1977,
     "kind": "Verein · Vereinschronik",
     "title": "Sulmingen weiht seinen Sportplatz ein",
@@ -3372,6 +3422,37 @@
     "names": []
   },
   {
+    "year": 1983,
+    "kind": "Vereinsgeschichte",
+    "title": "Der Fanfarenzug wird am 15. März gegründet",
+    "detail": "Bei der Gründung gab es 19 Aktive, davon 14 Bläser und fünf Trommler. Martin Hagel leitete die Musik, Peter Lutz war erster Vorsitzender. Die Chronik nennt Markus Fischer als Gründungsmitglied, aber keine Verwandtschaft zur älteren Fischer-Linie.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
+    "names": [
+      "Martin Hagel",
+      "Peter Lutz",
+      "Markus Fischer"
+    ]
+  },
+  {
+    "year": 1983,
+    "kind": "Vereinsgeschichte",
+    "title": "Erster Fanfarenauftritt mit geliehenen Kostümen",
+    "detail": "Beim Jubiläum der Krieger- und Soldatenkameradschaft am 17. Juli trat der Fanfarenzug erstmals auf. Für diesen und spätere Auftritte lieh er Kostüme vom Naturtheater Heidenheim.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
+    "names": []
+  },
+  {
+    "year": 1984,
+    "kind": "Vereinsgeschichte",
+    "title": "Der Fanfarenzug wird ins Vereinsregister eingetragen",
+    "detail": "Die Vereinschronik setzt die Eintragung ein Jahr nach der Gründung an. Sie nennt an dieser Stelle keine Registernummer.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
+    "names": []
+  },
+  {
     "year": 1985,
     "kind": "Verein · Vereinschronik",
     "title": "Eugen Mayer übernimmt die Leitung der Fußballabteilung",
@@ -3381,6 +3462,17 @@
     "names": [
       "Paul Bogenrieder",
       "Eugen Mayer"
+    ]
+  },
+  {
+    "year": 1985,
+    "kind": "Vereinsgeschichte",
+    "title": "Die Fanfaren bekommen ihre Landsknechtstracht",
+    "detail": "Der Verein wechselte zu nachgebildeten Landsknechtsuniformen in Rot, Schwarz und Weiß. Ab demselben Jahr bis 2022 führte Alwin Hagel den Verein.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
+    "names": [
+      "Alwin Hagel"
     ]
   },
   {
@@ -3416,6 +3508,17 @@
     "names": []
   },
   {
+    "year": 1993,
+    "kind": "Vereinsgeschichte",
+    "title": "Wolfgang Wagner wird im Sulminger Gemeindehaus gewählt",
+    "detail": "Die TSG datiert seine Wahl zum stellvertretenden Vorsitzenden auf den 16. Juni 1993. Er arbeitete später an Planung und Bau des Vereinsheims mit.",
+    "source": "TSG Maselheim-Sulmingen, Ehrungen",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Ehrungen/Ehrungen.html",
+    "names": [
+      "Wolfgang Wagner"
+    ]
+  },
+  {
     "year": 1995,
     "kind": "Verein · Vereinschronik",
     "title": "Neues Vereinsheim am Sulminger Sportplatz",
@@ -3440,9 +3543,36 @@
     "year": 2000,
     "kind": "Ortsgeschichte",
     "title": "Ortschronik zum Dorfjubiläum",
-    "detail": "Der digitale Katalog erschließt das Inhaltsverzeichnis: Gemeindekapitel und Höfeverzeichnis ab S. 58, Vereinskapitel ab S. 129 und Zeitzeugen ab S. 138. Der Band umfasst 223 Seiten; es ist nur das Inhaltsverzeichnis online nachgewiesen.",
+    "detail": "Der digitale Katalog erschließt das Inhaltsverzeichnis: Gemeindekapitel und Höfeverzeichnis ab S. 58, Vereinskapitel ab S. 129 und Zeitzeugen ab S. 138. Der Band umfasst 223 Seiten; es ist nur das Inhaltsverzeichnis online nachgewiesen. Das online einsehbare Inhaltsverzeichnis erschließt das Höfeverzeichnis (Abschnitt ab S. 58), Schule, Kindergarten und Wasserversorgung (ab S. 102), Feuerwehr und Brandfälle (ab S. 114), Vereine (ab S. 129) sowie Zeitzeugenberichte (ab S. 138). Die Kapitel selbst sind im verlinkten Auszug nicht enthalten.",
     "source": "Deutsche Nationalbibliothek, Inhaltsverzeichnis zu 750 Jahre Sulmingen",
     "url": "https://d-nb.info/960973486/04",
+    "names": [],
+    "related": [
+      {
+        "label": "Gemeinde Maselheim, 750 Jahre Sulmingen, Inhaltsverzeichnis bei der DNB",
+        "url": "https://d-nb.info/960973486/04#page=1"
+      }
+    ]
+  },
+  {
+    "year": 2000,
+    "kind": "Vereinsgeschichte",
+    "title": "Holger Neuer und Markus Fischer übernehmen musikalische Aufgaben",
+    "detail": "Die Chronik des Fanfarenzugs nennt ab 2000 Holger Neuer als musikalischen Leiter und Gründungsmitglied Markus Fischer als Stellvertreter.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
+    "names": [
+      "Holger Neuer",
+      "Markus Fischer"
+    ]
+  },
+  {
+    "year": 2006,
+    "kind": "Vereinsgeschichte",
+    "title": "Der Sulminger Fanfarenzug spielt im Vatikan",
+    "detail": "Laut eigener Chronik nahm der Zug an der Ehrenparade zum 500-jährigen Bestehen der Schweizergarde in Rom teil.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
     "names": []
   },
   {
@@ -3454,6 +3584,138 @@
     "url": "https://media.fwu.de/beihefte/46/024/4602479.pdf#page=5",
     "names": [
       "Helmuth Barth"
+    ]
+  },
+  {
+    "year": 2009,
+    "kind": "Vereinsgeschichte",
+    "title": "TSG ehrt Lothar Ruf und Eberhard Musenbock",
+    "detail": "Die TSG nennt Rufs langjährige Vorstandsarbeit sowie Musenbocks Vorsitz, spätere Schiedsrichterbetreuung und Einsatz für das Vereinsheim.",
+    "source": "TSG Maselheim-Sulmingen, Ehrungen",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Ehrungen/Ehrungen.html",
+    "names": [
+      "Lothar Ruf",
+      "Eberhard Musenbock"
+    ]
+  },
+  {
+    "year": 2010,
+    "kind": "Vereinsgeschichte",
+    "title": "Tennisplätze und Tennishütte: Ehrungen für Ogger und Bader",
+    "detail": "Die TSG ehrte Paul Ogger und Gustav Bader. Ogger hatte am Bau der Tennisplätze und der Hütte mitgewirkt und war 25 Jahre Platzwart. Bader war später elf Jahre Abteilungsleiter.",
+    "source": "TSG Maselheim-Sulmingen, Ehrungen",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Ehrungen/Ehrungen.html",
+    "names": [
+      "Paul Ogger",
+      "Gustav Bader"
+    ]
+  },
+  {
+    "year": 2010,
+    "kind": "Vereinsgeschichte",
+    "title": "Vier Ehrenmitglieder aus vier Sportbereichen",
+    "detail": "Die TSG ehrte Alfons Egelhofer (Freizeitsport), Erwin Knott (Tischtennis), Alfons Musenbock (Fußballjugend) und Gerhard Franz (Badminton).",
+    "source": "TSG Maselheim-Sulmingen, Ehrungen",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Ehrungen/Ehrungen.html",
+    "names": [
+      "Alfons Egelhofer",
+      "Erwin Knott",
+      "Alfons Musenbock",
+      "Gerhard Franz"
+    ]
+  },
+  {
+    "year": 2011,
+    "kind": "Ortsgeschichte",
+    "title": "Neues Gemeindehaus im Maselheimer Jahresschlussbericht",
+    "detail": "Der kommunale Jahresrückblick nennt den Neubau in Sulmingen als ein Hauptprojekt und verbindet ihn mit geringeren künftigen Unterhaltskosten.",
+    "source": "Mitteilungsblatt Maselheim Nr. 47, 23.12.2011, S. 2",
+    "url": "https://www.yumpu.com/de/document/view/9423339/mb-47-2011-maselheim/2",
+    "names": []
+  },
+  {
+    "year": 2012,
+    "kind": "Ortsgeschichte",
+    "title": "Das Gemeindehaus wird fertig",
+    "detail": "Die Fanfarenchronik datiert die Fertigstellung auf 2012 und nennt ihren Probenraum im Gebäude.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
+    "names": []
+  },
+  {
+    "year": 2016,
+    "kind": "Ortsgeschichte",
+    "title": "Landesbericht nennt die Passivbauweise des Sulminger Gemeindehauses",
+    "detail": "Das Umweltministerium führt den Neubau in seiner Vorstellung der ausgezeichneten Kommunen als Energiesparprojekt Maselheims an.",
+    "source": "Umweltministerium Baden-Württemberg, Informationen zu den Preisträgern 2016, PDF-Seite 8",
+    "url": "https://www.baden-wuerttemberg.de/fileadmin/redaktion/m-um/intern/Dateien/Dokumente/2_Presse_und_Service/Pressemitteilungen/2016/Informationen_zu_Preistr%C3%A4gern.pdf#page=8",
+    "names": []
+  },
+  {
+    "year": 2016,
+    "kind": "Vereinsgeschichte",
+    "title": "Gerhard Ruf für drei Jahrzehnte Fußballjugend geehrt",
+    "detail": "Die TSG führt seine durchgehende Mitarbeit von 1984 bis 2015 an, unter anderem als Jugendleiter und Jugendtrainer.",
+    "source": "TSG Maselheim-Sulmingen, Ehrungen",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Ehrungen/Ehrungen.html",
+    "names": [
+      "Gerhard Ruf"
+    ]
+  },
+  {
+    "year": 2017,
+    "kind": "Vereinsgeschichte",
+    "title": "Christl Egelhofer wird erstes weibliches Ehrenmitglied der TSG",
+    "detail": "Im Bericht zur Ehrung stehen 25 Jahre Ehrenamt. Zu ihren Aufgaben zählten Übungsleitung, Kasse und Schriftführung im Freizeitsport.",
+    "source": "TSG Maselheim-Sulmingen, Ehrungen",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Ehrungen/Ehrungen.html",
+    "names": [
+      "Christl Egelhofer"
+    ]
+  },
+  {
+    "year": 2018,
+    "kind": "Vereinsgeschichte",
+    "title": "August Maier singt mit 98 beim 70-jährigen Chorjubiläum",
+    "detail": "Der Chorverbandsbericht nennt August Maier als noch aktiven Tenor und Gründungsmitglied. Karl Mayer war Vorsitzender, Eugen Ruedel leitete den Chor. Maier und Mayer werden getrennt geführt; ein Familienanschluss ist nicht belegt.",
+    "source": "OCV aktuell 2/2018, S. 16 / PDF-Seite 17",
+    "url": "https://ocv1885.com/Dateien/OCV%20aktuell/2018_2.pdf#page=17",
+    "names": [
+      "August Maier",
+      "Karl Mayer",
+      "Eugen Ruedel"
+    ]
+  },
+  {
+    "year": 2018,
+    "kind": "Vereinsgeschichte",
+    "title": "Vom Wirts Stall zum Dorffest",
+    "detail": "Beim Jubiläum dankte Bürgermeister Elmar Braun den Dürnachspatzen für den Ausbau eines Vereinsraums im Sulminger Bauhof und die Hilfe am Pavillon. Der Bericht nennt den Chor als Initiator des Dorffests.",
+    "source": "OCV aktuell 2/2018, S. 16 / PDF-Seite 17",
+    "url": "https://ocv1885.com/Dateien/OCV%20aktuell/2018_2.pdf#page=17",
+    "names": [
+      "Elmar Braun"
+    ]
+  },
+  {
+    "year": 2020,
+    "kind": "Vereinsgeschichte",
+    "title": "Fanfarenzug tritt dem Blasmusik-Kreisverband Biberach bei",
+    "detail": "Das Jahr des Beitritts ist in der Vereinschronik verzeichnet.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
+    "names": []
+  },
+  {
+    "year": 2022,
+    "kind": "Vereinsgeschichte",
+    "title": "Andreas Baier folgt Alwin Hagel im Vorsitz",
+    "detail": "Die Fanfarenchronik dokumentiert den Wechsel nach Hagels Amtszeit seit 1985.",
+    "source": "Chronik des Fanfarenzugs Sulmingen",
+    "url": "https://fanfarenzug-sulmingen.de/?page_id=28",
+    "names": [
+      "Andreas Baier",
+      "Alwin Hagel"
     ]
   },
   {
