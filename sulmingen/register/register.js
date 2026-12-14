@@ -24,4 +24,4 @@ function start(data){
  }
  for(const e of [kind,q,from,until])e.addEventListener("input",draw);draw();
 }
-fetch("daten.json?v=3").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(start).catch(()=>{$("status").textContent="Das Register konnte nicht geladen werden."});
+fetch("daten.json?v=4").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(start).catch(()=>{$("status").textContent="Das Register konnte nicht geladen werden."});
