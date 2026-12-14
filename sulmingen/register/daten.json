@@ -3258,6 +3258,15 @@
     ]
   },
   {
+    "year": 1950,
+    "kind": "Archivbestand",
+    "title": "Sulmingen bleibt beim Forstamt Biberach",
+    "detail": "Zum 1. Juni 1950 blieb die Markung Sulmingen beim Forstamt Biberach, während Baltringens Gemeinde- und Privatwald von Dietenheim nach Biberach wechselte. Der zugrunde liegende Erlass vom 26. April 1950 ist mit der Signatur Wü 160 Acc 71/1995 Nr. 43 nachgewiesen.",
+    "source": "Landesarchiv Baden-Württemberg · Behördengeschichte Forstämter, S. 120 / PDF-S. 128",
+    "url": "https://www.landesarchiv-bw.de/sixcms/media.php/120/15738/Behoerdengeschichte%20Forstaemter.pdf#page=128",
+    "names": []
+  },
+  {
     "year": 1968,
     "kind": "Luftbild · Archivnachweis",
     "title": "Sulmingen auf zwei Bildern der Landesbefliegung",
@@ -3872,5 +3881,59 @@
     "names": [
       "Thomas Hauser"
     ]
+  },
+  {
+    "year": null,
+    "kind": "Archivbestand · Kataloghinweis",
+    "title": "Schulakten Sulmingen",
+    "detail": "Die Deutsche Digitale Bibliothek weist eine eigene Akte zur Sulminger Schule nach. Laufzeit, Lehrernamen und etwaige Klassenlisten sind aus dem Verweis allein nicht bekannt.",
+    "source": "Deutsche Digitale Bibliothek · Findmittelverweis",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/EU5LJQSGHZFJ5LBA6UHKWYVRJBVSNFI4",
+    "names": []
+  },
+  {
+    "year": null,
+    "kind": "Archivbestand · Kataloghinweis",
+    "title": "Gemeindevisitationen Sulmingen, erster Katalogtreffer",
+    "detail": "Als eigener Archivnachweis für die Gemeinde auffindbar. Die Protokolle selbst wurden noch nicht gelesen.",
+    "source": "Deutsche Digitale Bibliothek · Findmittelverweis",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/DY6OH3L4ZHNUJNKZCN2TK3VGYPLC66VW",
+    "names": []
+  },
+  {
+    "year": null,
+    "kind": "Archivbestand · Kataloghinweis",
+    "title": "Gemeindevisitationen Sulmingen, zweiter Katalogtreffer",
+    "detail": "Ein zweiter Katalogdatensatz mit gleichem Titel. Ob Laufzeit oder Inhalt sich überschneiden, ist noch offen.",
+    "source": "Deutsche Digitale Bibliothek · Findmittelverweis",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/IRM7NXA3YC6NPKAQ5ER6SQQHZGINSYJE",
+    "names": []
+  },
+  {
+    "year": null,
+    "kind": "Archivbestand · Kataloghinweis",
+    "title": "Grundgefälle und Verpachtung des Kiesgrubenplatzes",
+    "detail": "Der Aktentitel verbindet die Ablösung von Grundgefällen mit der Verpachtung eines Sulminger Kiesgrubenplatzes. Namen, genaue Lage und Vertragsdaten sind noch nicht überprüft.",
+    "source": "Deutsche Digitale Bibliothek · Findmittelverweis",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/EPXIB2ZGFVCZ2FBNXRYD2DMXFPM2HD7A",
+    "names": []
+  },
+  {
+    "year": null,
+    "kind": "Archivbestand · Kataloghinweis",
+    "title": "Bauakten zur Sulminger Pfarrkirche",
+    "detail": "Das Findmittel ordnet die Akten zur Pfarrkirche Sulmingen der Herrschaft Schemmerberg zu. Der Titel belegt den Bestand, aber noch keine einzelnen Bauaufträge.",
+    "source": "Deutsche Digitale Bibliothek · Findmittelverweis",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/LNTFRNKUWXM7S6H2CMNZPI5RXSA67WUQ",
+    "names": []
+  },
+  {
+    "year": null,
+    "kind": "Archivbestand · Kataloghinweis",
+    "title": "Publikationsakten Sulmingen",
+    "detail": "Ein eigener Katalogdatensatz mit dem Titel Publikationsakten. Eine inhaltliche Zuordnung zu konkreten Bekanntmachungen ist ohne Akteneinsicht offen.",
+    "source": "Deutsche Digitale Bibliothek · Findmittelverweis",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/535DHZLRWWFN3GW2MT6SHWBX77OW3IDY",
+    "names": []
   }
 ]
