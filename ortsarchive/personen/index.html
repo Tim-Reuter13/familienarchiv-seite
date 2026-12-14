@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow"><meta name="referrer" content="no-referrer">
+<title>Personenprofile · Ortsarchive</title><link rel="stylesheet" href="../style.css">
+<style>
+.profile-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
+.profile-list article{margin:0;min-width:0}.profile-list a{overflow-wrap:anywhere}
+.profile-count{margin-block:1.5rem .85rem}.profile-roles{margin-top:.7rem}.profile-roles li+li{margin-top:.4rem}
+</style><script defer src="personen.js?v=1"></script>
+</head>
+<body>
+<header class="wrap mast"><a href="../" class="mark"><span aria-hidden="true">GA</span> Ortsarchive</a><nav aria-label="Abschnitte"><a href="../">Ortsübersicht</a><a href="./">Personenprofile</a></nav></header>
+<main class="wrap">
+<header class="hero"><p class="eyebrow">Jüngere Ortsgeschichte · 2000 bis heute</p><h1 id="page-title">Personenprofile</h1><p class="lede" id="intro">Menschen hinter den Ortsgeschichten, mit ihrer belegten Rolle und dem Original dazu. Kein Einwohnerregister und kein Stammbaum.</p></header>
+<section class="filters" id="profile-filters" aria-label="Personen filtern"><label>Name oder Stichwort<input id="name" type="search" placeholder="z. B. Fischer, Jugendleiter …"></label><label>Ort<select id="place"><option value="">Alle Orte</option></select></label></section>
+<p id="profile-status" class="profile-count" role="status">Profile werden geladen …</p>
+<section class="profile-list" id="profiles" aria-label="Personenprofile"></section>
+</main><footer class="wrap">Quellenbezogene Ortsgeschichte. Gleiche Namen sind kein Identitäts- oder Verwandtschaftsbeleg.</footer>
+</body>
+</html>
