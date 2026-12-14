@@ -325,6 +325,63 @@
     "names": []
   },
   {
+    "year": 1774,
+    "title": "150 Gulden für drei Deckenbilder in St. Dionysius",
+    "detail": "Am 29. Juli wurde mit Andreas Brugger aus Langenargen eine Ausmalung in drei Deckenfeldern für 150 Gulden vereinbart. In der Aufzeichnung erscheinen der Heggbacher Beichtvater, Vertreter aus Schemmerberg und der Schultheiß von Äpfingen ohne ausgeschriebene Namen.",
+    "source": "Pfarrarchiv Sulmingen, Lade I, Fasc. III, Bausache Nr. 3 · Transkription XXIV A",
+    "url": "https://www.freieskunstforum.de/hosch_2014_salem_malerei.pdf#page=41",
+    "names": [
+      "Andreas Brugger"
+    ],
+    "kind": "Kirchengeschichte · Quellenbeleg"
+  },
+  {
+    "year": 1774,
+    "title": "Sechs Wochen Kost für den Maler und seinen Gehilfen",
+    "detail": "Das Pfarrrechnungsbuch rechnet sechs Wochen Verpflegung für Brugger und einen ungenannten Gehilfen aus Werenwag ab. Es führt außerdem ein zusätzliches Mose-Deckenbild und ein Hochaltarbild mit den Emmausjüngern an.",
+    "source": "Pfarrarchiv Sulmingen, Lade I, Fasc. III, Bausache Nr. 3 · Transkription XXIV A",
+    "url": "https://www.freieskunstforum.de/hosch_2014_salem_malerei.pdf#page=41",
+    "names": [
+      "Andreas Brugger"
+    ],
+    "kind": "Kirchengeschichte · Quellenbeleg"
+  },
+  {
+    "year": 1774,
+    "title": "Am 17. August wird die Kirchenmalerei begutachtet",
+    "detail": "Die Rechnungsabschriften nennen den Besuch zur Begutachtung der Malerei. Sie führen Ausgaben für Wein beim Besuch und den Schemmerberger Oberamtmann an, nennen ihn aber nicht namentlich.",
+    "source": "Pfarrarchiv Sulmingen, Lade I, Fasc. III, Bausache Nr. 3 · Transkriptionen XXIV A und B",
+    "url": "https://www.freieskunstforum.de/hosch_2014_salem_malerei.pdf#page=41",
+    "names": [
+      "Andreas Brugger"
+    ],
+    "kind": "Kirchengeschichte · Quellenbeleg"
+  },
+  {
+    "year": 1774,
+    "title": "Sulminger Pfarrverweser dankt dem Abt für das Dionysiusbild",
+    "detail": "Am 14. Oktober schrieb Carl Joseph Schwikart an Abt Anselm II. Das Gemälde habe zum Fest des Kirchenpatrons dessen Lebensgeschichte gezeigt. Die Unterschrift lautet in der Transkription Schwikart; die Editionsüberschrift verwendet Schweickart.",
+    "source": "Generallandesarchiv Karlsruhe, Salem 98/4033 · Transkription XXIV C",
+    "url": "https://www.freieskunstforum.de/hosch_2014_salem_malerei.pdf#page=42",
+    "names": [
+      "Carl Joseph Schwikart",
+      "Anselm II. von Salem",
+      "Andreas Brugger"
+    ],
+    "kind": "Kirchengeschichte · Quellenbeleg"
+  },
+  {
+    "year": 1774,
+    "title": "Bildbeleg: Moses am Dornbusch über der Orgel",
+    "detail": "Die kunsthistorische Studie reproduziert in Abb. 27 das Sulminger Mose-Fresko von Andreas Brugger. Das Bild ist von der Darstellung des Dionysius im Chor zu unterscheiden.",
+    "source": "Hubert Hosch, Studie zur Salemer Malerei, Abb. 27",
+    "url": "https://www.freieskunstforum.de/hosch_2014_salem_malerei.pdf#page=25",
+    "names": [
+      "Andreas Brugger"
+    ],
+    "kind": "Kirchengeschichte · Quellenbeleg"
+  },
+  {
     "year": 1802,
     "kind": "Kirchenbuch",
     "title": "Taufen, Trauungen und Beerdigungen, 1802–1866",
@@ -2363,6 +2420,19 @@
     ]
   },
   {
+    "year": 1905,
+    "title": "Beschädigtes Dionysiusfresko wird durch ein Abendmahl ersetzt",
+    "detail": "Hermann Eggart berichtet 1937 unter Verweis auf Benedikt Welser, dass bei der Restaurierung 1905 das beschädigte Deckenbild im Chor durch eine Abendmahlsdarstellung ersetzt wurde. Die Restaurierungsakte selbst wurde noch nicht geprüft.",
+    "source": "Hermann Eggart, Schriften des Vereins für Geschichte des Bodensees, 1937, S. 54",
+    "url": "https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/19718/file/BLB_Schriften_Bodensee_1937.pdf#page=65",
+    "names": [
+      "Hermann Eggart",
+      "Benedikt Welser",
+      "Andreas Brugger"
+    ],
+    "kind": "Kirchengeschichte · Quellenbeleg"
+  },
+  {
     "year": 1908,
     "kind": "Gewerbe · Zeitung OCR",
     "title": "Holzverkauf in Urban Rodis Wirtschaft",
@@ -3022,6 +3092,12 @@
     "url": "https://www.biberach-riss.de/PDF/Register_Zeit_und_Heimat.PDF?Ext=PDF&ObjID=3795&ObjLa=1&ObjSvrID=2940&WTR=1&_ts=1536222819#page=77",
     "names": [
       "Benedikt Welser"
+    ],
+    "related": [
+      {
+        "label": "Digitalisierte Hauptzeitung: Anzeiger vom Oberland (die einzelnen Welser-Folgen sind noch nicht zugeordnet)",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/3118927-1"
+      }
     ]
   },
   {
