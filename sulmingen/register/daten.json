@@ -2274,6 +2274,19 @@
     ]
   },
   {
+    "year": 1897,
+    "kind": "Person · Gedenkbuch",
+    "title": "Franziska Emsperger aus Sulmingen",
+    "detail": "Das öffentliche Gedenkbuch nennt als Eltern Anton Emsperger aus Sulmingen und Theresia geb. Neuer aus Burgrieden. Es belegt die Geburt in Sulmingen und Franziskas Ermordung in Grafeneck 1940. Die Quellenliste verweist auf den Sulminger Geburtseintrag Nr. 1/1897.",
+    "source": "Gesellschaft für Heimatpflege in Stadt und Kreis Biberach · Digitales Gedenkbuch, Biografie Franziska Emsperger",
+    "url": "https://www.gfh-biberach.de/digitales-gedenkbuch-der-ns-euthanasie-opfer-opferliste/#:~:text=Emsperger%2C%20Franziska",
+    "names": [
+      "Franziska Emsperger",
+      "Anton Emsperger",
+      "Theresia Neuer"
+    ]
+  },
+  {
     "year": 1899,
     "kind": "Bahn · Zeitgenössischer Druck",
     "title": "Sulmingen wird als Haltepunkt der Öchsle-Bahn geführt",
@@ -2993,7 +3006,7 @@
     "year": 1934,
     "kind": "Zeitung · OCR",
     "title": "Kreszentia Maier, geb. Fischer, feiert Silberhochzeit",
-    "detail": "Die Sulminger Meldung nennt sie mit ihrem Mann Lorenz Maier, Gemeindepfleger. Die Silberhochzeit weist ungefähr auf 1909. Ein genauer Trautag, Geburtsort und Eltern sind aus der Meldung nicht belegt; Zeitungsscan noch nicht gegengelesen. Keine nachgewiesene Verbindung zu heutigen Fischer-Profilen. Die digitalisierten katholischen Sulminger Trauungen enden 1866, die württembergische Zweitschrift 1886. Für eine Trauung um 1909 braucht es daher den späteren Kirchen- oder Standesamtsbestand; auch der Trauort ist noch zu belegen.",
+    "detail": "Die Sulminger Meldung nennt sie mit ihrem Mann Lorenz Maier, Gemeindepfleger. Die Silberhochzeit weist ungefähr auf 1909. Ein genauer Trautag, Geburtsort und Eltern sind aus der Meldung nicht belegt; Zeitungsscan noch nicht gegengelesen. Keine nachgewiesene Verbindung zu heutigen Fischer-Profilen. Die digitalisierten katholischen Sulminger Trauungen enden 1866, die württembergische Zweitschrift 1886. Für eine Trauung um 1909 braucht es daher den späteren Kirchen- oder Standesamtsbestand; auch der Trauort ist noch zu belegen. Zwei spätere Zeitungs-OCR-Treffer unter der Schreibweise Mayer weisen auf die Söhne Lorenz und Anton hin; die Zuordnung ist noch am Scan zu prüfen.",
     "source": "Der Rottumbote, 12. Mai 1934, S. 13",
     "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/5F5EHXHMQOAY5DYQXN2IIZ3JBKQLYJFH?issuepage=13",
     "names": [
@@ -3013,6 +3026,14 @@
       {
         "label": "Sulminger Ortschronik · Inhaltsverzeichnis mit Höfeverzeichnis",
         "url": "https://d-nb.info/960973486/04"
+      },
+      {
+        "label": "Folgespur 1941 · Zeitung",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZF7NV2O5WERS2FW6DFSNGYQSRNTAFNP4?issuepage=4"
+      },
+      {
+        "label": "Folgespur 1943 · Zeitung",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/N37S4YPAZL24JZINOITBWAPUN7HMVAAF?issuepage=6"
       }
     ]
   },
@@ -3029,6 +3050,32 @@
     ]
   },
   {
+    "year": 1941,
+    "kind": "Zeitung · OCR",
+    "title": "Lorenz Mayer junior: Zeitungsanzeige nennt seine Eltern",
+    "detail": "Die Texterkennung nennt Lorenz Mayer (21) sowie die Eltern Lorenz Mayer, Gemeindepfleger, und Kreszentia geb. Fischer. Auch Ebisweiler und Aulendorf stehen im Anzeigentext; daraus lässt sich kein genauer Wohnort einzelner Geschwister ableiten. Die Eltern passen zur Sulminger Silberhochzeitsmeldung 1934. Originalscan noch nicht gegengelesen.",
+    "source": "Verbo, 8. August 1941, S. 4",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZF7NV2O5WERS2FW6DFSNGYQSRNTAFNP4?issuepage=4",
+    "names": [
+      "Lorenz Mayer junior",
+      "Lorenz Mayer",
+      "Kreszentia Fischer"
+    ]
+  },
+  {
+    "year": 1943,
+    "kind": "Zeitung · OCR",
+    "title": "Anton Mayer: Zweite Anzeige führt zur Familie Mayer–Fischer",
+    "detail": "Die Texterkennung nennt Anton Mayer (28), die Eltern Lorenz Mayer und Kreszentia geb. Fischer sowie einen 1941 verstorbenen Bruder. Das passt zur Anzeige für Lorenz junior, ist aber noch am Originalscan abzugleichen. Die Eltern der Mutter bleiben unbekannt.",
+    "source": "Donau-Bodensee-Zeitung, 9. Oktober 1943, S. 6",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/N37S4YPAZL24JZINOITBWAPUN7HMVAAF?issuepage=6",
+    "names": [
+      "Anton Mayer",
+      "Lorenz Mayer",
+      "Kreszentia Fischer"
+    ]
+  },
+  {
     "year": 1968,
     "kind": "Luftbild · Archivnachweis",
     "title": "Sulmingen auf zwei Bildern der Landesbefliegung",
@@ -3041,6 +3088,18 @@
         "label": "Film 51 · Bild 313",
         "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_luftbilder/labw-2-5935426/Luftbild%2BFilm%2B51%2BBildnr%2B313%2BBild%2B1"
       }
+    ]
+  },
+  {
+    "year": 1971,
+    "kind": "Verein · Vereinschronik",
+    "title": "SV Sulmingen und SV Maselheim schließen sich zusammen",
+    "detail": "Die Vereinschronik nennt Alfons Seifert als Vorsitzenden des SV Sulmingen und Klaus Rimbach für den SV Maselheim. Rimbach übernahm nach der Fusion den Vorsitz der neuen TSG.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Alfons Seifert",
+      "Klaus Rimbach"
     ]
   },
   {
@@ -3066,6 +3125,165 @@
         "label": "DFF-Filmportal · Barth-Film (Sulmingen)",
         "url": "https://www.filmportal.de/en/node/1528142"
       }
+    ]
+  },
+  {
+    "year": 1972,
+    "kind": "Verein · Vereinschronik",
+    "title": "Franz Musenbock übernimmt den TSG-Vorsitz",
+    "detail": "Vorsitzender von 1972 bis 1974 laut Vereinschronik.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Franz Musenbock"
+    ]
+  },
+  {
+    "year": 1973,
+    "kind": "Verein · Vereinschronik",
+    "title": "Die TSG gründet die Tischtennisabteilung",
+    "detail": "Die Chronik datiert die Gründung der Abteilung auf 1973.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": []
+  },
+  {
+    "year": 1974,
+    "kind": "Verein · Vereinschronik",
+    "title": "Eberhard Musenbock folgt im TSG-Vorsitz",
+    "detail": "Vorsitzender von 1974 bis 1977 laut Vereinschronik. Eine Verwandtschaft mit Franz Musenbock steht dort nicht.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Eberhard Musenbock"
+    ]
+  },
+  {
+    "year": 1977,
+    "kind": "Verein · Vereinschronik",
+    "title": "Sulmingen weiht seinen Sportplatz ein",
+    "detail": "Die Vereinschronik führt Bau und Einweihung des Sportplatzes auf und nennt eine Traditionsmannschaft für die Feier.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": []
+  },
+  {
+    "year": 1977,
+    "kind": "Verein · Vereinschronik",
+    "title": "Guido Heinz wird TSG-Vorsitzender",
+    "detail": "Vorsitzender von 1977 bis 1978 laut Vereinschronik.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Guido Heinz"
+    ]
+  },
+  {
+    "year": 1978,
+    "kind": "Verein · Vereinschronik",
+    "title": "Günter Feldt wird TSG-Vorsitzender",
+    "detail": "Vorsitzender von 1978 bis 1979 laut Vereinschronik.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Günter Feldt"
+    ]
+  },
+  {
+    "year": 1979,
+    "kind": "Verein · Vereinschronik",
+    "title": "Eugen Schlachter übernimmt den TSG-Vorsitz",
+    "detail": "Vorsitzender von 1979 bis 1988 laut Vereinschronik.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Eugen Schlachter"
+    ]
+  },
+  {
+    "year": 1980,
+    "kind": "Verein · Vereinschronik",
+    "title": "Charles Klütsch leitet die Fußballabteilung",
+    "detail": "Die Vereinschronik nennt ihn ab Juni 1980. Im Juni 1981 wechselte die Leitung zu Paul Bogenrieder.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Charles Klütsch",
+      "Paul Bogenrieder"
+    ]
+  },
+  {
+    "year": 1981,
+    "kind": "Verein · Vereinschronik",
+    "title": "Die TSG eröffnet ihren ersten Tennisplatz",
+    "detail": "Im selben Jahr entstand die Tennisabteilung. 1983 kam die Tennishütte hinzu, 1985 ein zweiter Platz.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": []
+  },
+  {
+    "year": 1985,
+    "kind": "Verein · Vereinschronik",
+    "title": "Eugen Mayer übernimmt die Leitung der Fußballabteilung",
+    "detail": "Die Vereinschronik nennt im Juni 1985 den Wechsel von Paul Bogenrieder zu Eugen Mayer. Keine Zuordnung zur historischen Familie Mayer/Maier.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Paul Bogenrieder",
+      "Eugen Mayer"
+    ]
+  },
+  {
+    "year": 1989,
+    "kind": "Verein · Vereinschronik",
+    "title": "Udo Dachroth übernimmt den TSG-Vorsitz",
+    "detail": "Die Chronik führt ihn von 1989 bis 2009 als Vorstandsvorsitzenden.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Udo Dachroth"
+    ]
+  },
+  {
+    "year": 1989,
+    "kind": "Verein · Vereinschronik",
+    "title": "Armin Pröll übernimmt die Leitung im Tischtennis",
+    "detail": "Laut Vereinschronik folgte Armin Pröll auf Erwin Knott.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Erwin Knott",
+      "Armin Pröll"
+    ]
+  },
+  {
+    "year": 1993,
+    "kind": "Verein · Vereinschronik",
+    "title": "Badminton kommt als eigene Abteilung hinzu",
+    "detail": "Die Vereinschronik verzeichnet 1993 die Gründung der Badmintonabteilung.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": []
+  },
+  {
+    "year": 1995,
+    "kind": "Verein · Vereinschronik",
+    "title": "Neues Vereinsheim am Sulminger Sportplatz",
+    "detail": "Die Chronik nennt den Bau neben dem Sportplatz und führt eine Traditionsmannschaft zur Einweihung auf.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": []
+  },
+  {
+    "year": 1995,
+    "kind": "Verein · Vereinschronik",
+    "title": "Gustav Bader übernimmt die Tennisabteilung",
+    "detail": "Die Vereinschronik nennt den Wechsel von Karl-Heinz Amedick zu Gustav Bader.",
+    "source": "TSG Maselheim-Sulmingen · Vereinschronik",
+    "url": "https://www.tsg-maselheim-sulmingen.de/Verein/Chronik/Chronik.html",
+    "names": [
+      "Karl-Heinz Amedick",
+      "Gustav Bader"
     ]
   },
   {
