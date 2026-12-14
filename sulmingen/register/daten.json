@@ -1,5 +1,32 @@
 [
   {
+    "year": 1269,
+    "kind": "Urkunde",
+    "title": "Konrad von Sulmingen bezeugt einen Besitztausch in Maselheim",
+    "detail": "Am 1. Juni 1269 beurkundeten die Grafen Heinrich, Ulrich und Egino von Berg einen Tausch zugunsten Heggbachs. Konrad von Sulmingen und Konrad von Maselheim stehen in der Zeugenliste. Ob dieser Konrad mit dem Verkäufer von 1277 identisch ist, bleibt offen.",
+    "source": "Württembergisches Urkundenbuch, Band VII, Landesarchiv Baden-Württemberg",
+    "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_wub/2859/Die%2BBr%C3%BCder%2BHeinrich%2BUlrich%2Bund%2BEgino%2BGrafen%2Bvon%2BBerg%2BBerge%2Bbeurkunden%2Bals%2BPatronatherren%2Bder%2BSt%2BPeterskirche%2Bzu%2BLaupheim",
+    "names": [
+      "Konrad von Sulmingen",
+      "Konrad von Maselheim",
+      "Heinrich von Berg",
+      "Ulrich von Berg",
+      "Egino von Berg"
+    ]
+  },
+  {
+    "year": 1275,
+    "kind": "Urkunde",
+    "title": "Heinrich von Wennedach und sein Neffe übertragen einen Sulminger Hof",
+    "detail": "Die Urkunde nennt Pilgrim von Bach ausdrücklich als Sohn von Heinrichs Schwester. Beide übertrugen dem Kloster Heggbach einen Hof in Sulmingen. Die Urkunde nennt den Hof nicht als Vorläufer eines heute identifizierten Anwesens.",
+    "source": "Württembergisches Urkundenbuch, Band VII, Landesarchiv Baden-Württemberg",
+    "url": "https://www.leo-bw.de/web/guest/detail/-/Detail/details/DOKUMENT/labw_wub/3284/Heinrich%20von%20Wennedach%20und%20sein%20Schwestersohn%20Pilgrim%20von%20Bach%20geben%20und%20freien%20dem%20Kloster%20Heggbach%20einen%20Hof%20in%20Sulmin",
+    "names": [
+      "Heinrich von Wennedach",
+      "Pilgrim von Bach"
+    ]
+  },
+  {
     "year": 1277,
     "kind": "Urkunde",
     "title": "Eberhard Walch übergibt Besitz an Heggbach",
@@ -16,12 +43,18 @@
     "kind": "Urkunde",
     "title": "Konrad verkauft Besitz an das Kloster",
     "detail": "Graf Ulrich von Berg bestätigte den Verkauf durch Konrad. Die Quelle bezeichnet ihn als Sohn des bereits verstorbenen Hermann von Sulmingen.",
-    "source": "Württembergisches Urkundenbuch, Regest Nr. 3489; Oberamtsbeschreibung S. 268",
+    "source": "Württembergisches Urkundenbuch, 30. Januar 1277, Regest 3489; Oberamtsbeschreibung S. 268",
     "url": "https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Laupheim/Sulmingen",
     "names": [
       "Konrad von Sulmingen",
       "Hermann von Sulmingen",
       "Ulrich von Berg"
+    ],
+    "related": [
+      {
+        "label": "Landesarchiv: Regest 3489",
+        "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_wub/3489/Graf%2BUlrich%2Bvon%2BBerg%2Bbest%C3%A4tigt%2Bden%2Bdurch%2Bseinen%2BEigenmann%2BKonrad%2Bweiland%2BHermanns%2BSohn%2Bvon%2BSulmingen%2Bgeschehenen%2BVerkauf"
+      }
     ]
   },
   {
@@ -2095,6 +2128,17 @@
     ]
   },
   {
+    "year": 1879,
+    "kind": "Mühle",
+    "title": "Mahlmühle Diem und Sägmühle Schlachter konkurrieren um Dürnachwasser",
+    "detail": "Zimmermeister Josef Schlachter aus Maselheim errichtete 1879 bei Wennedach eine Sägmühle mit eigenem Kanal. Laut der Mühlenstudie wurde der gewünschte Aufstau nach Einwänden der flussabwärts gelegenen Sulminger Mahlmühle Diem nicht genehmigt. Wer damals für Diem Einspruch erhob, ist dort nicht mit Vornamen genannt.",
+    "source": "BC – Heimatkundliche Blätter, Frühe Wasserkraftnutzung, S. 66–67",
+    "url": "https://www.gfh-biberach.de/Hefte/BC-Heimatkundliche-Bl%C3%A4tter-f%C3%BCr-den-Kreis-Biberach/J11H1S55.pdf#page=12",
+    "names": [
+      "Josef Schlachter"
+    ]
+  },
+  {
     "year": 1880,
     "kind": "Auswanderung · Archivkartei",
     "title": "Johann Michael Schmid",
@@ -2375,6 +2419,28 @@
       "Anton Böckle",
       "Franz Sick",
       "Anna Geißmaier"
+    ]
+  },
+  {
+    "year": 1887,
+    "kind": "Verwaltung",
+    "title": "Sulminger Körperschaftswald in der Forstübersicht von 1887",
+    "detail": "Die Behördengeschichte führt Sulmingen unter den Körperschaftswaldungen des Reviers Biberach. Die zugrunde liegende Übersicht über Gemeindewald und sonstige öffentliche Wälder trägt die Signatur Wü 161/5 T 1 Nr. 253.",
+    "source": "Landesarchiv Baden-Württemberg, Behördengeschichte der Forstämter",
+    "url": "https://www.landesarchiv-bw.de/sixcms/media.php/120/15738/Behoerdengeschichte%2520Forstaemter.pdf#page=40",
+    "names": []
+  },
+  {
+    "year": 1893,
+    "kind": "Familie",
+    "title": "Familie Diem: Müller und Elektrizitätswerksbesitzer in Sulmingen",
+    "detail": "Melchior Diem wurde am 20. Mai 1893 als ältester Sohn von Bernhard und Klara Diem geboren. Bernhard war Müller und Elektrizitätswerksbesitzer. Melchior lernte ebenfalls Müller und sollte den Betrieb übernehmen. Die Quelle nennt hier weder Klaras Geburtsnamen noch den späteren Betriebsnachfolger.",
+    "source": "Antonia Denninger und Karl Seifert, Kriegstagebücher und Kriegsopfer, S. 72",
+    "url": "https://www.weltkrieg1-bc.de/wp-content/uploads/2019/02/wk1-bc-tagebuecher.pdf#page=1",
+    "names": [
+      "Melchior Diem",
+      "Bernhard Diem",
+      "Klara Diem"
     ]
   },
   {
@@ -2700,6 +2766,18 @@
     "url": "https://des.genealogy.net/search/show/918664",
     "names": [
       "Melchior Diem"
+    ]
+  },
+  {
+    "year": 1915,
+    "kind": "Foto und Brief",
+    "title": "Melchior Diem: datiertes Porträt und Brief an die Familie",
+    "detail": "Am 24. November 1915 ließ sich Diem während des Heimaturlaubs im Fotogeschäft C. Baumann in Biberach fotografieren. Die Veröffentlichung zeigt dieses Porträt und einen Ausschnitt aus seinem Brief vom 20. Juni 1915 an Eltern und Geschwister. Das Tagebuch beginnt im Dezember 1914; veröffentlicht sind Auszüge, keine vollständige Abschrift.",
+    "source": "Denninger und Seifert, Kriegstagebücher und Kriegsopfer, S. 72, 75–76",
+    "url": "https://www.weltkrieg1-bc.de/wp-content/uploads/2019/02/wk1-bc-tagebuecher.pdf#page=5",
+    "names": [
+      "Melchior Diem",
+      "C. Baumann"
     ]
   },
   {
@@ -3125,6 +3203,15 @@
     "names": []
   },
   {
+    "year": 1926,
+    "kind": "Zeitung",
+    "title": "Sulminger Hochwasser: Vier Männer an einer Brücke mitgerissen",
+    "detail": "Das Darmstädter Tagblatt berichtete am 8. Juni 1926, dass bei Aufräumungsarbeiten an einer Sulminger Brücke vier Männer mitgerissen wurden. Die Meldung nennt weder Namen noch den Ausgang. Der 8. Juni ist das Erscheinungsdatum, nicht der belegte Tag des Vorfalls.",
+    "source": "Darmstädter Tagblatt, Nr. 157, 8. Juni 1926, S. 8 (digitalisierter Zeitungstext)",
+    "url": "https://exist.ulb.tu-darmstadt.de/3/v/pa000232-0155",
+    "names": []
+  },
+  {
     "year": 1930,
     "kind": "Zeitung · OCR",
     "title": "Witwe Rodi bei der Bahnhofrestauration",
@@ -3387,6 +3474,18 @@
       "Benedikt Welser"
     ],
     "kind": "Archivbestand · Kataloghinweis"
+  },
+  {
+    "year": 1955,
+    "kind": "Familie",
+    "title": "Melchior Diems Rückkehr, seine Schwester Fanny und das Tagebuch",
+    "detail": "Nach schweren Kriegsverletzungen konnte Diem den elterlichen Betrieb nicht wie vorgesehen übernehmen. Seine Schwester Fanny versorgte ihn. Er starb laut der Studie am 24. Januar 1955 in Sulmingen; Fanny und eine Nichte bewahrten sein Tagebuch auf. Die Studie zeigt auch ein späteres Lazarettfoto.",
+    "source": "Denninger und Seifert, Kriegstagebücher und Kriegsopfer, S. 72 und 77",
+    "url": "https://www.weltkrieg1-bc.de/wp-content/uploads/2019/02/wk1-bc-tagebuecher.pdf#page=6",
+    "names": [
+      "Melchior Diem",
+      "Fanny Diem"
+    ]
   },
   {
     "year": 1968,
@@ -3944,6 +4043,15 @@
     ]
   },
   {
+    "year": 2016,
+    "kind": "Verein",
+    "title": "Nach dem Unwetter: TSG-Rasenspielfeld in der Landesförderliste",
+    "detail": "Die Förderübersicht nennt für die TSG Maselheim-Sulmingen die Sanierung eines 5.800 m² großen Rasenspielfelds samt Einfriedung, bei 34.080 Euro Gesamtkosten und 17.040 Euro Förderung. Der genaue Platz wird in der Tabellenzeile nicht genannt.",
+    "source": "Landtag Baden-Württemberg, Drucksache 16/8470, Anlage 6",
+    "url": "https://www.landtag-bw.de/resource/blob/249682/4956a2a0714d886425be9b8f243dffdf/16_8470_D.pdf#page=13",
+    "names": []
+  },
+  {
     "year": 2017,
     "kind": "Vereinsgeschichte",
     "title": "Christl Egelhofer wird erstes weibliches Ehrenmitglied der TSG",
@@ -4039,6 +4147,15 @@
       "Sven Wolf"
     ],
     "kind": "Vereinsgeschichte"
+  },
+  {
+    "year": 2026,
+    "kind": "Planung",
+    "title": "Dürnach und Saubach: überarbeitetes Schutzkonzept mit sechs Becken",
+    "detail": "Die Stadt Biberach nennt Sulmingen ausdrücklich unter den zu schützenden Orten. Das überarbeitete Programm sieht sechs statt neun Rückhaltebecken vor. Die Stadt berichtete über die Umplanung der Mittleren Halde; ein Baubeginn war damit nicht belegt.",
+    "source": "Stadt Biberach, Bauausschussbericht zum Hochwasserschutzkonzept",
+    "url": "https://www.biberach-riss.de/Rathaus-und-Service/Mitteilungen/Bauausschuss-bef%C3%BCrwortet-%C3%BCberarbeitetes-Hochwasserschutzkonzept-D%C3%BCrnach-Saubach.php?FID=4010.1736.1&ModID=255",
+    "names": []
   },
   {
     "year": null,
