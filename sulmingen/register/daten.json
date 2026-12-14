@@ -2056,6 +2056,26 @@
     ]
   },
   {
+    "year": 1880,
+    "kind": "Grundstück · Zeitungsscan",
+    "title": "Haus Nr. 17: Witwe Link kündigt Versteigerung an",
+    "detail": "Für den 29. Juli ist im Rathaus die Versteigerung des Anwesens der Witwe des Söldners Johannes Link angekündigt. Die Anzeige beschreibt ein zweistöckiges Haus mit Scheune, Stall und Obstgarten, neben Michael Maurer und Braumeister Rupf. Der Sterbeeintrag führt zu Franziska geb. Sautter als Ehefrau. Zuschlag und heutige Adresse sind nicht belegt.",
+    "source": "Der Verkündiger, 22. Juli 1880, S. 1",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/7OS6UIKX3P2SPSIFYL7QCTATCR6NK2LW?issuepage=1",
+    "names": [
+      "Johannes Link",
+      "Franziska Sautter",
+      "Michael Maurer",
+      "Braumeister Rupf"
+    ],
+    "related": [
+      {
+        "label": "Sterbeeintrag Johannes Link, 1879, Nr. 10",
+        "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/sulmingen/M+0436%252C+B+004/?pg=118"
+      }
+    ]
+  },
+  {
     "year": 1881,
     "kind": "Trauung · Archivscan",
     "title": "August Gretzinger × Kreszenz Rodi",
@@ -2309,6 +2329,44 @@
     "source": "Landesamt für Denkmalpflege · Öchsle-Bahn, Baugeschichte",
     "url": "https://www.bauforschung-bw.de/objekt/id/139042216821/oechsle-bahn-in-88447-warthausen/",
     "names": []
+  },
+  {
+    "year": 1903,
+    "kind": "Feuerwehr · Zeitungsscan",
+    "title": "Vier Sulminger erhalten das Feuerwehrdienst-Ehrenzeichen",
+    "detail": "Das Oberamt meldet die Auszeichnung für die Sulminger Ökonomen Anton Frech, Georg Hummler, Anton Rodi und Fidel Welser. Im Druck steht Hummler; die Texterkennung liest den Namen an dieser Stelle falsch. Gleichnamige Personen aus anderen Jahren sind nicht automatisch dieselben.",
+    "source": "Laupheimer Verkündiger, 21. Februar 1903, S. 1",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE7LHV5WDGF544SHXJIFG74RS7NKW4Y6?issuepage=1",
+    "names": [
+      "Anton Frech",
+      "Georg Hummler",
+      "Anton Rodi",
+      "Fidel Welser"
+    ]
+  },
+  {
+    "year": 1908,
+    "kind": "Gewerbe · Zeitung OCR",
+    "title": "Holzverkauf in Urban Rodis Wirtschaft",
+    "detail": "Die Anzeige kündigt für den 17. Januar einen Verkauf von Eichenholz aus der Mühlhalde in der Wirtschaft des Urban Rodi an. Der Name der Wirtschaft geht aus dem ausgewerteten Ausschnitt nicht sicher hervor.",
+    "source": "Anzeiger vom Oberland, 15. Januar 1908, S. 3",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/L67AZXPCSHBEU5SWSP756YFN5CXBRXAI?issuepage=3",
+    "names": [
+      "Urban Rodi"
+    ]
+  },
+  {
+    "year": 1913,
+    "kind": "Gemeinde · Zeitung OCR",
+    "title": "Schultheiß, früherer Schultheiß und Pfarrer, 1913",
+    "detail": "Ein Sulminger Abschnitt einer gedruckten Spendenliste nennt Hummler als Schultheiß, Maier als früheren Schultheißen und Scheuerle als Pfarrer. Die Meldung liefert im ausgewerteten Abschnitt keine Vornamen.",
+    "source": "Laupheimer Verkündiger, 2. Februar 1913, S. 5",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6UJIGBIJOAMTOGZWU76HKK2O3LNKYDZ?issuepage=5",
+    "names": [
+      "Schultheiß Hummler",
+      "Schultheiß a. D. Maier",
+      "Pfarrer Scheuerle"
+    ]
   },
   {
     "year": 1914,
@@ -2969,6 +3027,17 @@
     ]
   },
   {
+    "year": 1930,
+    "kind": "Gewerbe · Zeitung OCR",
+    "title": "Kaufmann Alfons Ruf: Haus Nr. 84 am Äpfinger Weg",
+    "detail": "Eine amtliche Anzeige kündigt die Versteigerung des auf Alfons Ruf eingetragenen Anwesens an. Genannt sind Hausnummer 84, Parzelle 988/3 und ein gemeinderätlicher Schätzwert von 6.000 Reichsmark. Das ist weder ein nachgewiesener Verkaufspreis noch eine heutige Hausnummer.",
+    "source": "Laupheimer Verkündiger, 16. Oktober 1930, S. 4",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDGD7TIMWCGDEDGJFY7ZTXXMB2DZRGR7?issuepage=4",
+    "names": [
+      "Alfons Ruf"
+    ]
+  },
+  {
     "year": 1931,
     "kind": "Zeitung · OCR",
     "title": "Hochzeitseinladung ins Lamm",
@@ -2978,6 +3047,46 @@
     "names": [
       "August Gretzinger",
       "Lina Schädler"
+    ]
+  },
+  {
+    "year": 1931,
+    "kind": "Gewerbe · Zeitung OCR",
+    "title": "Maurermeister Anton Frech baut für Rodi und die Witwe Rupf",
+    "detail": "Zwei Zeitungen berichten: Frech erwarb das baufällige Anwesen des verstorbenen Anton Härle und baute um. Für Metzger Josef Rodi errichtete er ein Wohn- und Wirtschaftsgebäude an der Bahnhofstraße, für die Witwe Rupf einen Anbau. Kein Beleg für die Identität mit dem 1903 ausgezeichneten Anton Frech.",
+    "source": "Laupheimer Verkündiger und Anzeiger vom Oberland, jeweils 26. November 1931",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/VY4COA75KIKPIDYKQIC7WPPGT2BHINAX?issuepage=4",
+    "names": [
+      "Anton Frech",
+      "Anton Härle",
+      "Josef Rodi",
+      "Witwe Rupf"
+    ],
+    "related": [
+      {
+        "label": "Parallelbericht, S. 7",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/DY3Y4XZSFFS5YQ4CGKSQI4LWZ3TIPPNL?issuepage=7"
+      }
+    ]
+  },
+  {
+    "year": 1931,
+    "kind": "Gemeinde · Zeitung OCR",
+    "title": "Vier ausscheidende Sulminger Gemeinderäte 1931",
+    "detail": "Zwei Zeitungen nennen den Wagnermeister Josef Müller, den Landwirt Josef Angele, den Bauern Bernhard Maier und Gemeindepfleger Lorenz Maier. Der Amtsname ist eine zusätzliche Spur zu Lorenz Maier aus der Silberhochzeitsmeldung 1934.",
+    "source": "Laupheimer Verkündiger und Anzeiger vom Oberland, jeweils 26. November 1931",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/VY4COA75KIKPIDYKQIC7WPPGT2BHINAX?issuepage=4",
+    "names": [
+      "Josef Müller",
+      "Josef Angele",
+      "Bernhard Maier",
+      "Lorenz Maier"
+    ],
+    "related": [
+      {
+        "label": "Parallelbericht, S. 7",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/DY3Y4XZSFFS5YQ4CGKSQI4LWZ3TIPPNL?issuepage=7"
+      }
     ]
   },
   {
@@ -3050,6 +3159,32 @@
     ]
   },
   {
+    "year": 1935,
+    "kind": "Gewerbe · Zeitung OCR",
+    "title": "A. Braun besteht die Baumwartprüfung",
+    "detail": "Die Sulminger Ortsmeldung vom 31. Januar berichtet, dass A. Braun in Laupheim die Prüfung für Baumwarte bestand. Ein ausgeschriebener Vorname fehlt.",
+    "source": "Der Rottumbote, 1. Februar 1935, S. 8",
+    "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/4DPXF6EHRZUKRBR6O7FFZLHMZUEDTWYN?issuepage=8",
+    "names": [
+      "A. Braun"
+    ]
+  },
+  {
+    "year": 1938,
+    "kind": "Adressbuch · Bestandsnachweis",
+    "title": "Adressbuch für Stadt und Kreis Laupheim: Spur für Sulmingen",
+    "detail": "Die zeitgenössische Adressbuchbibliografie nennt einen Band für Stadt und Kreis Laupheim von 1938 und getrennt davon einen Band für den Landkreis Biberach 1939 ohne die Stadt. Das Biberacher Adressbuch von 1902 führt Sulmingen nicht in seiner Ortsliste. Umfang und Sulminger Seiten der späteren Bände sind noch nicht geprüft.",
+    "source": "Adressbuch der Deutschen Adressbücher 1939 · Württemberg, Einträge 168 und 170",
+    "url": "https://genwiki39.genealogy.net/Adressbuch_der_Deutschen_Adressb%C3%BCcher_1939/B%C3%BCcher",
+    "names": [],
+    "related": [
+      {
+        "label": "Ortsliste Biberacher Adressbuch 1902",
+        "url": "https://genwiki39.genealogy.net/Biberach_an_der_Ri%C3%9F/Adressbuch_1902"
+      }
+    ]
+  },
+  {
     "year": 1941,
     "kind": "Zeitung · OCR",
     "title": "Lorenz Mayer junior: Zeitungsanzeige nennt seine Eltern",
@@ -3073,6 +3208,21 @@
       "Anton Mayer",
       "Lorenz Mayer",
       "Kreszentia Fischer"
+    ]
+  },
+  {
+    "year": 1946,
+    "kind": "Ortsgeschichte · Archivgestützter Aufsatz",
+    "title": "Sulmingen: Ortsgruppe im politischen Neubeginn 1946",
+    "detail": "Für die CDU-Ortsgruppe nennt die wiedergegebene Landratsamtsmeldung den 17. Juni als Gründungstag. Der Aufsatz nennt für Sulmingen Georg Hummler, Josef Müller, Bernhard Maier, Josef Braunger und Anton Frech. Die Namensgleichheiten zu älteren Meldungen bleiben offen.",
+    "source": "BC – Heimatkundliche Blätter für den Kreis Biberach, S. 43, mit Landratsamtsmeldung vom 25. September 1946",
+    "url": "https://www.gfh-biberach.de/Hefte/BC-Heimatkundliche-Bl%C3%A4tter-f%C3%BCr-den-Kreis-Biberach/J9H2S41.pdf#page=3",
+    "names": [
+      "Georg Hummler",
+      "Josef Müller",
+      "Bernhard Maier",
+      "Josef Braunger",
+      "Anton Frech"
     ]
   },
   {
