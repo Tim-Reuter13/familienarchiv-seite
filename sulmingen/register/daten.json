@@ -30,12 +30,16 @@
     "year": 1277,
     "kind": "Urkunde",
     "title": "Eberhard Walch übergibt Besitz an Heggbach",
-    "detail": "Eberhard genannt Walch übergab Besitz in Sulmingen und Mietingen an das Kloster. Er behielt die Nutzung auf Lebenszeit und schuldete dafür jährlich ein Pfund Wachs. Graf Ulrich von Schelklingen beurkundete den Vorgang.",
-    "source": "Württembergisches Urkundenbuch, Landesarchiv / LEO-BW, Nr. 3492",
-    "url": "https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/17384/Sulmingen%2B-%2BAltgemeinde~Teilort",
+    "detail": "Eberhard genannt Walch übergab Besitz in Sulmingen und Mietingen an das Kloster. Er behielt die Nutzung auf Lebenszeit und schuldete dafür jährlich ein Pfund Wachs. Graf Ulrich von Schelklingen beurkundete den Vorgang. Das Regest datiert den Vorgang auf 10. Februar 1277 und nennt Eberhard von Bußmannshausen, Ulrich von Bach, Konrad den Vogt und Konrad von Berg als Zeugen; sie werden nicht als Sulminger Einwohner geführt.",
+    "source": "WUB XI, Nr. N5684, S. 538; HStA Stuttgart B 456 U 13a",
+    "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-3492.pdf",
     "names": [
       "Eberhard genannt Walch",
-      "Ulrich von Schelklingen"
+      "Ulrich von Schelklingen",
+      "Eberhard von Bußmannshausen",
+      "Ulrich von Bach",
+      "Konrad der Vogt",
+      "Konrad von Berg"
     ]
   },
   {
@@ -61,35 +65,79 @@
     "year": 1280,
     "kind": "Urkunde",
     "title": "Eberhard von Haisterkirch gibt eine Hube auf",
-    "detail": "Die Junker von Warthausen nahmen die Hube entgegen und übertrugen das Eigentum an Äbtissin und Konvent von Heggbach. Das Regest nennt mehrere Zeugen, nicht allesamt Sulminger.",
-    "source": "Württembergisches Urkundenbuch, Landesarchiv / LEO-BW, Nr. 3840",
-    "url": "https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/17384/Sulmingen%2B-%2BAltgemeinde~Teilort",
+    "detail": "Die Junker von Warthausen nahmen die Hube entgegen und übertrugen das Eigentum an Äbtissin und Konvent von Heggbach. Das Regest nennt mehrere Zeugen, nicht allesamt Sulminger. Das WUB setzt den 1. August 1280 an, ein Heggbacher Repertorium 1275; die Datierung ist nicht eindeutig. Als Zeugen nennt das Regest unter anderem den älteren Wilhelm von Essendorf und Endres von Lanquart (Herrlishöfen).",
+    "source": "Württembergisches Urkundenbuch VIII, Nr. 2986, S. 235–236",
+    "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-3840.pdf",
     "names": [
-      "Eberhard von Haisterkirch"
+      "Eberhard von Haisterkirch",
+      "Wilhelm der Ältere von Essendorf",
+      "Endres von Lanquart"
+    ]
+  },
+  {
+    "year": 1290,
+    "kind": "Urkunde",
+    "title": "König Rudolf überträgt Gerichtsbarkeit und Güter in Sulmingen",
+    "detail": "Am 13. Dezember 1290 in Ulm übertrug König Rudolf die ans Reich zurückgegebenen Rechte und Güter an Äbtissin und Konvent von Heggbach. Genannt sind die Grafen Hartmann von Brandenburg, beide Konrade von Kirchberg und Otto von Neuhausen; auch Walthers frühere Lehen erscheinen. Der Text folgt dem verschollenen Original; spätere Register datieren abweichend 1291.",
+    "source": "Württembergisches Urkundenbuch IX, Nr. 4042",
+    "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-4990.pdf",
+    "names": [
+      "König Rudolf",
+      "Hartmann von Brandenburg",
+      "Konrad der Ältere von Kirchberg",
+      "Konrad der Jüngere von Kirchberg",
+      "Otto von Neuhausen",
+      "Walter von Warthausen"
     ]
   },
   {
     "year": 1291,
     "kind": "Urkunde",
     "title": "Walter von Warthausen verkauft Güter für 120 Mark Silber",
-    "detail": "Das Kloster kaufte Güter und Rechte in Sulmingen. Die Urkunde nennt als Ersatz für die bisherigen Lehnsherren unter anderem Einkünfte aus einer Mühle in Langenschemmern.",
-    "source": "Württembergisches Urkundenbuch, Regest Nr. 5012; Oberamtsbeschreibung S. 268",
-    "url": "https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Laupheim/Sulmingen",
+    "detail": "Das Kloster kaufte Güter und Rechte in Sulmingen. Die Urkunde nennt als Ersatz für die bisherigen Lehnsherren unter anderem Einkünfte aus einer Mühle in Langenschemmern. Für Langenschemmern werden zwei Pfund Einkünfte aus der Mühle und drei Pfund vom Baltmarshof unterschieden. Das sind keine Kaufpreise für die Mühle oder den Hof.",
+    "source": "Württembergisches Urkundenbuch IX, Nr. 4062, S. 413–414",
+    "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-5012.pdf",
     "names": [
       "Walter von Warthausen",
       "Hartmann von Brandenburg",
       "Konrad der Ältere von Kirchberg",
       "Konrad der Jüngere von Kirchberg",
       "Otto von Neuhausen"
+    ],
+    "related": [
+      {
+        "label": "Zugehöriger Verzicht der Grafen",
+        "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-5014.pdf"
+      }
+    ]
+  },
+  {
+    "year": 1291,
+    "kind": "Urkunde",
+    "title": "Vier Grafen bestätigen den Verzicht auf die Sulminger Lehensrechte",
+    "detail": "Am 5. Januar 1291 beurkundeten Hartmann von Brandenburg, Otto von Neuhausen sowie Konrad der Ältere und Konrad der Jüngere von Kirchberg ihren Verzicht zum Vorteil Heggbachs. Diese Urkunde bestätigt denselben Besitzvorgang wie Walthers Verkauf für 120 Mark Silber, keinen zweiten Kauf.",
+    "source": "Württembergisches Urkundenbuch IX, Nr. 4063",
+    "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-5014.pdf",
+    "names": [
+      "Hartmann von Brandenburg",
+      "Otto von Neuhausen",
+      "Konrad der Ältere von Kirchberg",
+      "Konrad der Jüngere von Kirchberg"
+    ],
+    "related": [
+      {
+        "label": "Verkaufsurkunde des Walther, Nr. 4062",
+        "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-5012.pdf"
+      }
     ]
   },
   {
     "year": 1293,
     "kind": "Urkunde",
     "title": "Konrad von Sulmingen als Urkundenzeuge",
-    "detail": "Konrad erscheint in einer Zeugenliste zu einer Wiese in der Pfarrei Bierlingen. Ob er mit dem 1277 genannten Konrad gleichzusetzen ist, bleibt offen.",
-    "source": "Württembergisches Urkundenbuch, Landesarchiv / LEO-BW",
-    "url": "https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/17384/Sulmingen%2B-%2BAltgemeinde~Teilort",
+    "detail": "Konrad erscheint in einer Zeugenliste zu einer Wiese in der Pfarrei Bierlingen. Ob er mit dem 1277 genannten Konrad gleichzusetzen ist, bleibt offen. Das in Ehingen ausgestellte Original ist auf den 7. Mai 1293 datiert.",
+    "source": "WUB X, Nr. 4380, S. 138; Original GLA Karlsruhe 4/7023",
+    "url": "https://www.leo-bw.de/media/labw_wub/current/delivered/pdf/wub-5349.pdf",
     "names": [
       "Konrad von Sulmingen"
     ]
@@ -2540,7 +2588,7 @@
     "year": 1897,
     "kind": "Person · Gedenkbuch",
     "title": "Franziska Emsperger aus Sulmingen",
-    "detail": "Das öffentliche Gedenkbuch nennt als Eltern Anton Emsperger aus Sulmingen und Theresia geb. Neuer aus Burgrieden. Es belegt die Geburt in Sulmingen und Franziskas Ermordung in Grafeneck 1940. Die Quellenliste verweist auf den Sulminger Geburtseintrag Nr. 1/1897.",
+    "detail": "Das öffentliche Gedenkbuch nennt als Eltern Anton Emsperger aus Sulmingen und Theresia geb. Neuer aus Burgrieden. Es belegt die Geburt in Sulmingen und Franziskas Ermordung in Grafeneck 1940. Die Quellenliste verweist auf den Sulminger Geburtseintrag Nr. 1/1897. Die Biografie nennt den 31. Dezember 1921 als Todestag der Mutter und den 15. August 1929 für den Vater. Beim Geburtsregister steht ein irreführender späterer Sterbenachtrag: Sonnenstein und 17. Oktober 1940. Das Gedenkbuch dokumentiert die Ermordung am 4. Oktober 1940 in Grafeneck. Das genannte Foto und das Schulzeugnis in StAS Wü 68/1 T 1 Nr. 4001 wurden nicht eingesehen. Der im Gedenkbuch erwähnte Bruder ist nicht mit Leonhard Emsperger gleichgesetzt.",
     "source": "Gesellschaft für Heimatpflege in Stadt und Kreis Biberach · Digitales Gedenkbuch, Biografie Franziska Emsperger",
     "url": "https://www.gfh-biberach.de/digitales-gedenkbuch-der-ns-euthanasie-opfer-opferliste/#:~:text=Emsperger%2C%20Franziska",
     "names": [
@@ -2571,6 +2619,15 @@
     "detail": "Am 1. März wurde die Verlängerung der Schmalspurstrecke von Warthausen nach Biberach in Betrieb genommen. Dort gab es für die Schmalspurzüge eine kleine Drehscheibe am Bahnhofsvorplatz.",
     "source": "Landesamt für Denkmalpflege · Öchsle-Bahn, Baugeschichte",
     "url": "https://www.bauforschung-bw.de/objekt/id/139042216821/oechsle-bahn-in-88447-warthausen/",
+    "names": []
+  },
+  {
+    "year": 1900,
+    "kind": "Bildquelle",
+    "title": "Historische Ansichtskarte aus Sulmingen um 1900",
+    "detail": "Die digitalisierte Mehrbildkarte ist eine Quelle für das frühere Ortsbild. Die Datierung ist ungefähr und die Datei identifiziert keine Personen.",
+    "source": "Historische Ansichtskarte, Digitalisat bei Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sulmingen-1900.jpg",
     "names": []
   },
   {
@@ -3596,6 +3653,25 @@
     ]
   },
   {
+    "year": 1968,
+    "kind": "Luftbild",
+    "title": "Sulmingen und Heggbacher Mühle auf Luftbildern von 1968",
+    "detail": "Die Landesbefliegung dokumentiert Sulmingen auf den benachbarten Aufnahmen 313 bis 315. Der Katalog nennt Äpfingen und die Untere Ziegelhütte bei Bild 313, die Heggbacher Mühle und Luxenweiler bei 314, außerdem Heggbach bei 315. Damit lässt sich das Ortsbild vergleichen, nicht das Eigentum an einzelnen Höfen bestimmen.",
+    "source": "Landesarchiv Baden-Württemberg, Landesbefliegung 1968, Film 51",
+    "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_luftbilder/labw-2-5935427/Luftbild%2BFilm%2B51%2BBildnr%2B314%2BBild%2B1",
+    "names": [],
+    "related": [
+      {
+        "label": "Film 51, Bild 313",
+        "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_luftbilder/labw-2-5935426/Luftbild%2BFilm%2B51%2BBildnr%2B313%2BBild%2B1"
+      },
+      {
+        "label": "Film 51, Bild 315",
+        "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_luftbilder/labw-2-5935428/Luftbild%2BFilm%2B51%2BBildnr%2B315%2BBild%2B1"
+      }
+    ]
+  },
+  {
     "year": 1969,
     "kind": "Vereinsgeschichte",
     "title": "Der Obst- und Gartenbauverein beginnt seine Arbeit",
@@ -3997,6 +4073,17 @@
     ]
   },
   {
+    "year": 2010,
+    "kind": "Bildquelle",
+    "title": "Sulminger Kirche und Pfarrhaus in einer Baudokumentation",
+    "detail": "Die Fotodokumentation von Dieter-Robert Pietschmann zeigt St. Dionysius mit Turm und Pfarrhaus. Sie bietet eine neuere Vergleichsansicht zur historischen Ansichtskarte; 2010 ist das Jahr der Dokumentation.",
+    "source": "Universitätsbibliothek Heidelberg / ART-Dok, Kirchenburgen Teil III, S. 61",
+    "url": "https://archiv.ub.uni-heidelberg.de/artdok/1452/1/Kirchenburgen_Teil_III_2010.pdf#page=61",
+    "names": [
+      "Dieter-Robert Pietschmann"
+    ]
+  },
+  {
     "year": 2011,
     "kind": "Ortsgeschichte",
     "title": "Neues Gemeindehaus im Maselheimer Jahresschlussbericht",
@@ -4229,6 +4316,20 @@
     "url": "https://www.ochsenhausen.de/fileadmin/Dateien/Dateien/Bekanntmachungen_Wasserverband_Rottumtal/HRB_Mittlere_Halde_Antrag_auf_Planfeststellung/59_Antrag_artschutzrechtliche_Befreiung.pdf#page=6",
     "names": [],
     "kind": "Gemeinde · Zeitdokument"
+  },
+  {
+    "year": 2024,
+    "kind": "Feuerwehr",
+    "title": "Martin Moll führt durch die Sulminger Fahrzeugweihe",
+    "detail": "Bei der Fahrzeugweihe am 21. April 2024 führte Abteilungskommandant Martin Moll durch das Programm. Der Kreisfeuerwehrverband nennt Bürgermeister Marc Hoffmann, Herbert Glutsch und Thomas Dörflinger als Gäste.",
+    "source": "Kreisfeuerwehrverband Biberach, Bericht vom 21. April 2024",
+    "url": "https://www.kfv-biberach.de/home?b=1001081&c=NL%2CND1000022&s=djEtSHD78gDfrcbQslmWFtvMJluYrKMLwaABcB8bCWKzEtU%3D",
+    "names": [
+      "Martin Moll",
+      "Marc Hoffmann",
+      "Herbert Glutsch",
+      "Thomas Dörflinger"
+    ]
   },
   {
     "year": 2025,
@@ -4469,6 +4570,19 @@
         "label": "Aufsatz: Grenzsteinzeugen und Sulminger S",
         "url": "https://www.gfh-biberach.de/Hefte/BC-Heimatkundliche-Bl%C3%A4tter-f%C3%BCr-den-Kreis-Biberach/J2H1S31.pdf#page=3"
       }
+    ]
+  },
+  {
+    "year": null,
+    "kind": "Vereine",
+    "title": "Chöre und Vereinsarbeit beim Sulminger Dorffest",
+    "detail": "Die Veranstalter nennen Nadja Saiger für Canta Bella, Claudia Ruf für das aus dem Kirchenchor entstandene Kaffeehaus und Christa Ruf für den Obst- und Gartenbauverein. Der Eintrag dokumentiert die genannten öffentlichen Funktionen, keine Verwandtschaft und keinen Amtszeitbeginn.",
+    "source": "Sulminger Dorffest, Selbstdarstellung der Vereine",
+    "url": "https://www.sulminger-dorffest.de/vereine/",
+    "names": [
+      "Nadja Saiger",
+      "Claudia Ruf",
+      "Christa Ruf"
     ]
   }
 ]
