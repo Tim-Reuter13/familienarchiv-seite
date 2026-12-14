@@ -2274,6 +2274,30 @@
     ]
   },
   {
+    "year": 1899,
+    "kind": "Bahn · Zeitgenössischer Druck",
+    "title": "Sulmingen wird als Haltepunkt der Öchsle-Bahn geführt",
+    "detail": "Die Verkehrsmeldung unterscheidet den Haltepunkt Sulmingen ausdrücklich von der Haltestelle Maselheim. Die schmalspurige Strecke Warthausen–Ochsenhausen wurde am 30. November 1899 feierlich eröffnet.",
+    "source": "Zeitgenössisches Verkehrsblatt, Digitalisat S. 7; Landesamt für Denkmalpflege, Objekt Öchsle-Bahn",
+    "url": "https://sbc.org.pl/Content/200939/PDF/iii4304-1899-51-0001.pdf#page=7",
+    "names": [],
+    "related": [
+      {
+        "label": "Landesamt für Denkmalpflege · Streckengeschichte",
+        "url": "https://www.bauforschung-bw.de/objekt/id/139042216821/oechsle-bahn-in-88447-warthausen/"
+      }
+    ]
+  },
+  {
+    "year": 1900,
+    "kind": "Bahn · Denkmalinventar",
+    "title": "Vom Sulminger Öchsle-Halt weiter bis Biberach",
+    "detail": "Am 1. März wurde die Verlängerung der Schmalspurstrecke von Warthausen nach Biberach in Betrieb genommen. Dort gab es für die Schmalspurzüge eine kleine Drehscheibe am Bahnhofsvorplatz.",
+    "source": "Landesamt für Denkmalpflege · Öchsle-Bahn, Baugeschichte",
+    "url": "https://www.bauforschung-bw.de/objekt/id/139042216821/oechsle-bahn-in-88447-warthausen/",
+    "names": []
+  },
+  {
     "year": 1914,
     "kind": "Namensnennung",
     "title": "Alois Müller",
@@ -2912,6 +2936,15 @@
     ]
   },
   {
+    "year": 1926,
+    "kind": "Bahn · Bauplan",
+    "title": "Bauzeichnung für ein Sulminger Bahn-Nebengebäude",
+    "detail": "Der Bahnplan zeigt Grundriss, Schnitt und Ansichten eines Toilettengebäudes. Die Archivdatierung belegt die Zeichnung, aber nicht, ob oder wann das Gebäude ausgeführt wurde.",
+    "source": "Staatsarchiv Ludwigsburg · K 412 IV DO 14466",
+    "url": "https://www.landesarchiv-bw.de/plink/?f=2-1949516",
+    "names": []
+  },
+  {
     "year": 1930,
     "kind": "Zeitung · OCR",
     "title": "Witwe Rodi bei der Bahnhofrestauration",
@@ -2960,13 +2993,27 @@
     "year": 1934,
     "kind": "Zeitung · OCR",
     "title": "Kreszentia Maier, geb. Fischer, feiert Silberhochzeit",
-    "detail": "Die Sulminger Meldung nennt sie mit ihrem Mann Lorenz Maier, Gemeindepfleger. Die Silberhochzeit weist ungefähr auf 1909. Ein genauer Trautag, Geburtsort und Eltern sind aus der Meldung nicht belegt; Zeitungsscan noch nicht gegengelesen. Keine nachgewiesene Verbindung zu heutigen Fischer-Profilen.",
+    "detail": "Die Sulminger Meldung nennt sie mit ihrem Mann Lorenz Maier, Gemeindepfleger. Die Silberhochzeit weist ungefähr auf 1909. Ein genauer Trautag, Geburtsort und Eltern sind aus der Meldung nicht belegt; Zeitungsscan noch nicht gegengelesen. Keine nachgewiesene Verbindung zu heutigen Fischer-Profilen. Die digitalisierten katholischen Sulminger Trauungen enden 1866, die württembergische Zweitschrift 1886. Für eine Trauung um 1909 braucht es daher den späteren Kirchen- oder Standesamtsbestand; auch der Trauort ist noch zu belegen.",
     "source": "Der Rottumbote, 12. Mai 1934, S. 13",
     "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/5F5EHXHMQOAY5DYQXN2IIZ3JBKQLYJFH?issuepage=13",
     "names": [
       "Kreszentia Fischer",
       "Kreszentia Maier",
       "Lorenz Maier"
+    ],
+    "related": [
+      {
+        "label": "Matricula · katholischer Bestand Sulmingen",
+        "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/sulmingen/"
+      },
+      {
+        "label": "Matricula · Zweitschrift des Landesarchivs",
+        "url": "https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-17384/"
+      },
+      {
+        "label": "Sulminger Ortschronik · Inhaltsverzeichnis mit Höfeverzeichnis",
+        "url": "https://d-nb.info/960973486/04"
+      }
     ]
   },
   {
@@ -2979,6 +3026,46 @@
     "names": [
       "Pater Heyd",
       "Pater Ebert"
+    ]
+  },
+  {
+    "year": 1968,
+    "kind": "Luftbild · Archivnachweis",
+    "title": "Sulmingen auf zwei Bildern der Landesbefliegung",
+    "detail": "Die Kataloge zu Film 51, Bildern 313 und 314, führen Sulmingen als Ortsbezug. Die beiden Aufnahmen eignen sich zum Vergleich der Ortsentwicklung; eine Zuordnung einzelner Höfe oder Eigentümer folgt daraus nicht.",
+    "source": "Landesarchiv Baden-Württemberg · Landesbefliegung 1968, Film 51",
+    "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_luftbilder/labw-2-5935427/Luftbild%2BFilm%2B51%2BBildnr%2B314%2BBild%2B1",
+    "names": [],
+    "related": [
+      {
+        "label": "Film 51 · Bild 313",
+        "url": "https://www.leo-bw.de/de/web/guest/detail-gis/-/Detail/details/DOKUMENT/labw_luftbilder/labw-2-5935426/Luftbild%2BFilm%2B51%2BBildnr%2B313%2BBild%2B1"
+      }
+    ]
+  },
+  {
+    "year": 1972,
+    "kind": "Person · Filmgeschichte",
+    "title": "Der Sulminger Kameramann Helmuth Barth und der Oscar-Film",
+    "detail": "Helmuth Barth, laut Landesbibliografie am 29. März 1933 in Sulmingen geboren, wird für The Hellstrom Chronicle (1971) als Kameramann geführt. Der Film gewann 1972 den Oscar als bester Dokumentar-Langfilm. Die Academy führt Produzent Walon Green als Preisträger; Barth war an der Kamera beteiligt.",
+    "source": "Landesbibliografie Baden-Württemberg; SLASH-Festival · Filmcredits; Academy of Motion Picture Arts and Sciences · Oscars 1972",
+    "url": "https://www.leo-bw.de/en/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/1011580608/Barth%2BHelmut",
+    "names": [
+      "Helmuth Barth"
+    ],
+    "related": [
+      {
+        "label": "Kamera-Credits",
+        "url": "https://2023.slashfilmfestival.com/programm-2023/the-hellstrom-chronicle/"
+      },
+      {
+        "label": "Oscars 1972 · Dokumentarfilm",
+        "url": "https://www.oscars.org/oscars/ceremonies/1972/H"
+      },
+      {
+        "label": "DFF-Filmportal · Barth-Film (Sulmingen)",
+        "url": "https://www.filmportal.de/en/node/1528142"
+      }
     ]
   },
   {
