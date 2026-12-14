@@ -18,10 +18,11 @@ function start(data){
    const wrap=tag("div");const badge=tag("span",r.kind);badge.className="badge";
    wrap.append(badge,tag("h2",r.title),tag("p",r.detail));
    if(/^https:\/\//.test(r.url)){const link=tag("a",r.source);link.href=r.url;link.target="_blank";link.rel="noopener noreferrer";wrap.append(link)}
+   for(const s of r.related??[]){if(/^https:\/\//.test(s.url)){const link=tag("a",s.label);link.href=s.url;link.target="_blank";link.rel="noopener noreferrer";wrap.append(tag("p"),link)}}
    if(r.kind==="Urkunde"&&r.names.length)wrap.append(tag("p",r.names.join(" · ")));
    node.append(date,wrap);return node
   }));
  }
  for(const e of [kind,q,from,until])e.addEventListener("input",draw);draw();
 }
-fetch("daten.json?v=4").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(start).catch(()=>{$("status").textContent="Das Register konnte nicht geladen werden."});
+fetch("daten.json?v=5").then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(start).catch(()=>{$("status").textContent="Das Register konnte nicht geladen werden."});
