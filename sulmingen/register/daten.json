@@ -3215,7 +3215,7 @@
     "year": 1934,
     "kind": "Zeitung · OCR",
     "title": "Kreszentia Maier, geb. Fischer, feiert Silberhochzeit",
-    "detail": "Die Sulminger Meldung nennt sie mit ihrem Mann Lorenz Maier, Gemeindepfleger. Die Silberhochzeit weist ungefähr auf 1909. Ein genauer Trautag, Geburtsort und Eltern sind aus der Meldung nicht belegt; Zeitungsscan noch nicht gegengelesen. Keine nachgewiesene Verbindung zu heutigen Fischer-Profilen. Die digitalisierten katholischen Sulminger Trauungen enden 1866, die württembergische Zweitschrift 1886. Für eine Trauung um 1909 braucht es daher den späteren Kirchen- oder Standesamtsbestand; auch der Trauort ist noch zu belegen. Zwei spätere Zeitungs-OCR-Treffer unter der Schreibweise Mayer weisen auf die Söhne Lorenz und Anton hin; die Zuordnung ist noch am Scan zu prüfen.",
+    "detail": "Die Sulminger Meldung nennt sie mit ihrem Mann Lorenz Maier, Gemeindepfleger. Die Silberhochzeit weist ungefähr auf 1909. Ein genauer Trautag, Geburtsort und Eltern sind aus der Meldung nicht belegt; Zeitungsscan noch nicht gegengelesen. Keine nachgewiesene Verbindung zu heutigen Fischer-Profilen. Die digitalisierten katholischen Sulminger Trauungen enden 1866, die württembergische Zweitschrift 1886. Für eine Trauung um 1909 braucht es daher den späteren Kirchen- oder Standesamtsbestand; auch der Trauort ist noch zu belegen. Zwei spätere Zeitungs-OCR-Treffer unter der Schreibweise Mayer weisen auf die Söhne Lorenz und Anton hin; die Zuordnung ist noch am Scan zu prüfen. Ebisweiler gehört zum katholischen Pfarrsprengel Aulendorf. Im Aulendorfer Traubuch M 0582, B 046, Bilder 69–76 (Jahr 1909, Einträge 1–35) war das gesuchte Paar nicht zu finden. Der Maier auf Bild 73, Nr. 18, heißt August und ist nicht Lorenz. Damit ist eine Trauung in dieser Pfarrei im Jahr 1909 nicht belegt; der Zivilstand und andere Trauorte bleiben offen.",
     "source": "Der Rottumbote, 12. Mai 1934, S. 13",
     "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/5F5EHXHMQOAY5DYQXN2IIZ3JBKQLYJFH?issuepage=13",
     "names": [
@@ -3243,6 +3243,14 @@
       {
         "label": "Folgespur 1943 · Zeitung",
         "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/N37S4YPAZL24JZINOITBWAPUN7HMVAAF?issuepage=6"
+      },
+      {
+        "label": "Aulendorf · Beginn des geprüften Traujahrs 1909 (Bild 69)",
+        "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aulendorf/M+0582%252C+B+046/?pg=69"
+      },
+      {
+        "label": "Aulendorf · Schluss des geprüften Traujahrs 1909 (Bild 76)",
+        "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/aulendorf/M+0582%252C+B+046/?pg=76"
       }
     ]
   },
