@@ -95,6 +95,20 @@
     ]
   },
   {
+    "year": 1298,
+    "kind": "Urkunde",
+    "title": "Heinrich genannt Hartmann verkauft Sulminger Güter für 50 Mark Silber",
+    "detail": "Am 30. April 1298 übertrugen die Grafen Hartmann von Brandenburg und Otto von Neuhaus der Äbtissin Irmengard und dem Konvent zu Heggbach das Eigentum an den Gütern. Heinrich hatte sie zuvor als Lehen inne und an das Kloster verkauft. Das ist nicht der Verkauf des Walther von Warthausen von 1291.",
+    "source": "Württembergisches Urkundenbuch XI, Nr. 5123, S. 136–137; Spitalarchiv Biberach Nr. 32",
+    "url": "https://www.leo-bw.de/en/detail/-/Detail/details/DOKUMENT/labw_wub/6134/x",
+    "names": [
+      "Heinrich genannt Hartmann von Sulmingen",
+      "Irmengard",
+      "Hartmann von Brandenburg",
+      "Otto von Neuhaus"
+    ]
+  },
+  {
     "year": 1301,
     "kind": "Person · Historischer Index",
     "title": "Rüdiger Pfaff",
@@ -320,6 +334,15 @@
     ]
   },
   {
+    "year": 1640,
+    "kind": "Ortsgeschichte",
+    "title": "Sulmingen und Äpfingen bitten um einen Seelsorger",
+    "detail": "Die edierten Akten zum Dreißigjährigen Krieg verzeichnen am 7. Januar 1640 den Wunsch der Untertanen beider Dörfer nach einem Seelsorger in der Nähe. Weder die Unterzeichner noch die Antwort werden in der Passage genannt. Die im Absatz folgenden Einwohnerzahlen betreffen andere Orte.",
+    "source": "Akten zur Geschichte des dreißigjährigen Krieges am Bodensee, S. 153",
+    "url": "https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/19738/file/BLB_Schriften_Bodensee_1915.pdf#page=162",
+    "names": []
+  },
+  {
     "year": 1720,
     "kind": "Kirchenbuch",
     "title": "Taufen, Trauungen und weitere Register, 1720–1837",
@@ -340,13 +363,46 @@
     ]
   },
   {
+    "year": 1764,
+    "kind": "Ratsprotokoll",
+    "title": "Sulminger Schmid-Erben erheben eine Schuldforderung in Biberach",
+    "detail": "Ende 1764 gewährte der Rat dem Hospital-Sekretär Schmidt vier Wochen zur Stellungnahme. Im Januar 1765 ist seine schriftliche Erwiderung protokolliert; der Rat wollte sie den Sulminger Erben mitteilen. Die beiden Stellen nennen weder die Vornamen der Erben noch den Ausgang des Streits.",
+    "source": "Wielands Amtliche Schriften, Band 1.2, S. 29 und 54",
+    "url": "https://api.pageplace.de/preview/DT0400.9783110723007_A42395234/preview-9783110723007_A42395234.pdf#page=33",
+    "names": [],
+    "related": [
+      {
+        "label": "Erwiderung im Januar 1765, S. 54",
+        "url": "https://api.pageplace.de/preview/DT0400.9783110723007_A42395234/preview-9783110723007_A42395234.pdf#page=58"
+      }
+    ]
+  },
+  {
     "year": 1765,
     "kind": "Ortsgeschichte",
     "title": "Neues Pfarrhaus aus dem Kirchenfonds",
-    "detail": "Das Pfarrhaus mit Hof und Garten wurde 1765 neu errichtet. Als Finanzierungsquelle nennt die Oberamtsbeschreibung den Kirchenfonds.",
+    "detail": "Das Pfarrhaus mit Hof und Garten wurde 1765 neu errichtet. Als Finanzierungsquelle nennt die Oberamtsbeschreibung den Kirchenfonds. Das Denkmalinventar (BC073) nennt 1766 und Kloster Salem als Bauherrn; die Abweichung bleibt bis zu einer Bauabrechnung offen.",
     "source": "Oberamtsbeschreibung Laupheim, 1856, S. 266",
     "url": "https://de.wikisource.org/wiki/Beschreibung_des_Oberamts_Laupheim/Sulmingen",
-    "names": []
+    "names": [],
+    "related": [
+      {
+        "label": "Denkmalinventar BC073",
+        "url": "https://www.rvdi.de/fileadmin/regionalentwicklung/kultur_denkmale/RVDI_Kulturlandschaften_Denkmale.pdf#page=152"
+      }
+    ]
+  },
+  {
+    "year": 1767,
+    "kind": "Kirchenkunst",
+    "title": "Franz Antoni Dürr rechnet ein Steinwappen für Sulmingen ab",
+    "detail": "In seiner Rechnung aus Mimmenhausen vom 26. November 1767 führt der Bildhauer zwei gehauene Steinwappen auf: eines für Mentelshausen, das andere für Sulmingen, zu je 18 Gulden. Eine Zahlungsbestätigung ist Maria Theresia Faichtmayr zugeschrieben. Wo genau das Sulminger Stück angebracht wurde und ob es erhalten ist, steht nicht in der Rechnung.",
+    "source": "Horst Sauer, Archivalien zu Joseph Anton Faichtmayer, S. 448, Beilage 13",
+    "url": "https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/27297/file/BLB_Sauer_Archivalien_Joseph_Anton_Faichtmayer.pdf#page=67",
+    "names": [
+      "Franz Antoni Dürr",
+      "Maria Theresia Faichtmayr"
+    ]
   },
   {
     "year": 1773,
@@ -415,6 +471,15 @@
     "kind": "Kirchengeschichte · Quellenbeleg"
   },
   {
+    "year": 1800,
+    "kind": "Baudenkmal",
+    "title": "Fachwerk-Pfarrscheuer um 1800",
+    "detail": "Das Denkmalinventar BC073 beschreibt die Pfarrscheuer in Fachwerk und datiert sie ungefähr um 1800. Sie ist vom benachbarten Pfarrhaus zu trennen. Für dieses nennt das Inventar 1766, die Oberamtsbeschreibung 1765.",
+    "source": "Regionalverband Donau-Iller, Kulturlandschaften und Denkmale, Objekt BC073",
+    "url": "https://www.rvdi.de/fileadmin/regionalentwicklung/kultur_denkmale/RVDI_Kulturlandschaften_Denkmale.pdf#page=152",
+    "names": []
+  },
+  {
     "year": 1802,
     "kind": "Kirchenbuch",
     "title": "Taufen, Trauungen und Beerdigungen, 1802–1866",
@@ -422,6 +487,18 @@
     "source": "Matricula, Diözesanarchiv Rottenburg · M 0436, B 003",
     "url": "https://data.matricula-online.eu/de/deutschland/rottenburg-stuttgart/sulmingen/M+0436%252C+B+003/",
     "names": []
+  },
+  {
+    "year": 1803,
+    "kind": "Archivspur",
+    "title": "Heggbacher Besitz in Sulmingen fällt an die Grafen von Plettenberg",
+    "detail": "Laut Bestandsbeschreibung erhielt Plettenberg nach der Säkularisation vor allem Mietingen und Sulmingen; Waldbott-Bassenheim erhielt die Klostergebäude und den größeren Teil des bisherigen Herrschaftsgebiets. Die letzten Plettenberg-Güter des ehemaligen Klosterterritoriums wurden 1902 verkauft. Das Jahr 1902 belegt keinen bestimmten Sulminger Hofverkauf.",
+    "source": "Landesarchiv Baden-Württemberg, Bestandsbeschreibung Kloster Heggbach, im Archives Portal Europe",
+    "url": "https://www.archivesportaleurope.net/advanced-search/search-in-archives/results-%28archives%29/?levelName=archdesc&recordId=labw-1-5019&repositoryCode=DE-00000905&t=fa",
+    "names": [
+      "Grafen von Plettenberg",
+      "Graf von Waldbott-Bassenheim"
+    ]
   },
   {
     "year": 1808,
@@ -1389,12 +1466,22 @@
     "year": 1851,
     "kind": "Auswanderung · Archivkartei",
     "title": "Victoria Schaich",
-    "detail": "Die Sulmingerin ist als Nonne mit Ziel Thalbach in Österreich erfasst. Johann Martin Winter aus Sulmingen wird als Bürge genannt. Eine Verwandtschaft mit Theresia Winter ist nicht belegt.",
-    "source": "Landesarchiv BW · HStAS E 143 Bü 486 Qu 28; StAS Wü 65/18 Bü 434",
+    "detail": "Die Auswandererkartei nennt den 22. September 1827 als Geburtsdatum, Sulmingen als Wohnort und den 4. September 1851 für die Auswanderung der Nonne nach „Talbach, Österreich“. Johann Martin Winter aus Sulmingen bürgte für sie. Thalbach in Bregenz ist wegen Theresia Winters Ziel plausibel, aber für Victoria noch nicht durch ein Ordensregister belegt.",
+    "source": "Landesarchiv: HStAS E 143 Bü 486 Qu 28; StAS Wü 65/18 Bü 434; Kartei Nr. 30030",
     "url": "https://www.leo-bw.de/en/detail/-/Detail/details/PERSON/labw_auswandererdatenbank/40565/Schaich%20Victoria",
     "names": [
       "Victoria Schaich",
       "Johann Martin Winter"
+    ],
+    "related": [
+      {
+        "label": "Theresia Winters Karte mit Kloster Thalbach",
+        "url": "https://www.leo-bw.de/en/detail/-/Detail/details/PERSON/labw_auswandererdatenbank/49412/Winter%20Theresia"
+      },
+      {
+        "label": "Geschichte des Klosters Thalbach",
+        "url": "https://www.daswerk-fso.org/kloster-thalbach"
+      }
     ]
   },
   {
@@ -1471,11 +1558,17 @@
     "year": 1855,
     "kind": "Auswanderung · Archivkartei",
     "title": "Theresia Winter",
-    "detail": "Die Karte nennt Sulmingen als Wohnort und das Kloster Thalbach bei Bregenz als Ziel. Ob dort ein Ordenseintritt folgte, ist nicht geprüft.",
-    "source": "Landesarchiv BW · HStAS E 143 Bü 492 Qu 28; StAS Wü 65/18 Bü 419",
+    "detail": "Die Auswandererkartei nennt den 24. März 1830 als Geburtsdatum, Sulmingen als Wohnort und 1855 das Kloster Thalbach bei Bregenz als Ziel. Ob sie dort Gelübde ablegte und mit Johann Martin Winter verwandt war, ist nicht geprüft.",
+    "source": "Landesarchiv: HStAS E 143 Bü 492 Qu 28; StAS Wü 65/18 Bü 419 fol. 40 Nr. 1; Kartei Nr. 39515",
     "url": "https://www.leo-bw.de/en/detail/-/Detail/details/PERSON/labw_auswandererdatenbank/49412/Winter%20Theresia",
     "names": [
       "Theresia Winter"
+    ],
+    "related": [
+      {
+        "label": "Victoria Schaich und ihr Bürge Johann Martin Winter",
+        "url": "https://www.leo-bw.de/en/detail/-/Detail/details/PERSON/labw_auswandererdatenbank/40565/Schaich%20Victoria"
+      }
     ]
   },
   {
@@ -2142,8 +2235,8 @@
     "year": 1880,
     "kind": "Auswanderung · Archivkartei",
     "title": "Johann Michael Schmid",
-    "detail": "Der Zimmermann aus Sulmingen wollte 1880 allein nach Nordamerika. Laut Karte wollten seine Frau und die beiden Söhne nicht mit. Die Sulminger Trauung mit Justina Miller 1862 nennt einen Zimmermann desselben Namens mit genau demselben Geburtsdatum (20. März 1832). Die Identität ist damit sehr plausibel, Justinas Name steht aber nicht im Auswanderungsdatensatz.",
-    "source": "Landesarchiv BW · StAS Wü 65/18 Bü 449",
+    "detail": "Der Zimmermann aus Sulmingen wollte 1880 allein nach Nordamerika. Laut Karte wollten seine Frau und die beiden Söhne nicht mit. Die Sulminger Trauung mit Justina Miller 1862 nennt einen Zimmermann desselben Namens mit genau demselben Geburtsdatum (20. März 1832). Die Identität ist damit sehr plausibel, Justinas Name steht aber nicht im Auswanderungsdatensatz. Die Kartei verzeichnet 400 Mark Vermögen. Ob er tatsächlich in Nordamerika ankam, ist nicht belegt.",
+    "source": "Staatsarchiv Sigmaringen Wü 65/18 Bü 449; Glatzle-Kartei Nr. 49924",
     "url": "https://www.leo-bw.de/en-GB/detail/-/Detail/details/PERSON/labw_auswandererdatenbank/51179/Schmid%20Johann%20Michael",
     "names": [
       "Johann Michael Schmid",
@@ -3737,6 +3830,15 @@
     "kind": "Öffentliche Ämter · Zeitdokument"
   },
   {
+    "year": 1987,
+    "kind": "Kirchenverwaltung",
+    "title": "Sulminger Evangelische kommen zur Kirchengemeinde Warthausen",
+    "detail": "Das Amtsblatt nennt Sulmingen neben Äpfingen und Laupertshausen ausdrücklich bei der Bildung der evangelischen Kirchengemeinde Warthausen aus Teilen der Biberacher Stadtpfarrkirchengemeinde. Hinweis für die Suche nach jüngeren evangelischen Quellen, keine Aussage über Einzelpersonen.",
+    "source": "Evangelisches Amtsblatt Württemberg, Bd. 52, S. 299",
+    "url": "https://kirchenrecht-ekwue.de/kabl/61707.pdf#page=15",
+    "names": []
+  },
+  {
     "year": 1989,
     "kind": "Verein · Vereinschronik",
     "title": "Udo Dachroth übernimmt den TSG-Vorsitz",
@@ -4353,5 +4455,20 @@
     "source": "Deutsche Digitale Bibliothek · Findmittelverweis",
     "url": "https://www.deutsche-digitale-bibliothek.de/item/535DHZLRWWFN3GW2MT6SHWBX77OW3IDY",
     "names": []
+  },
+  {
+    "year": null,
+    "kind": "Objekt",
+    "title": "Das versteckte S unter Sulminger Grenzsteinen",
+    "detail": "LEO-BW zeigt einen Sulminger Grenzsteinzeugen. Der heimatkundliche Aufsatz beschreibt das vertieft eingeprägte S als Ortskennzeichen. Solche Marken lagen als Nachweis unter einem Grenzstein; für das abgebildete Sulminger Stück ist kein konkreter Grenzpunkt belegt.",
+    "source": "Landesamt für Geoinformation / LEO-BW; BC – Heimatkundliche Blätter",
+    "url": "https://www.leo-bw.de/en-GB/web/guest/detail-gis/-/Detail/details/DOKUMENT/lgl_grenzsteinzeugen/161/Grenzsteinzeuge%2BSulmingen",
+    "names": [],
+    "related": [
+      {
+        "label": "Aufsatz: Grenzsteinzeugen und Sulminger S",
+        "url": "https://www.gfh-biberach.de/Hefte/BC-Heimatkundliche-Bl%C3%A4tter-f%C3%BCr-den-Kreis-Biberach/J2H1S31.pdf#page=3"
+      }
+    ]
   }
 ]
